@@ -104,29 +104,53 @@
 </head>
 <body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-emerald-200 selection:text-emerald-950">
 
-  <!-- TOAST NOTIFICATION CONTAINER -->
+  <!-- Toast Notification Container -->
   <div id="toast-container" class="fixed top-5 right-5 z-[100] flex flex-col gap-2.5 max-w-sm w-[calc(100%-2.5rem)] pointer-events-none"></div>
 
   <!-- ===================================================================== -->
-  <!-- VIEW 1: HALAMAN PUBLIK (PENGUNJUNG & CALON SANTRI)                    -->
+  <!-- VIEW 1: HALAMAN PUBLIK                                                -->
   <!-- ===================================================================== -->
   <div id="public-view" class="min-h-screen flex flex-col">
-
-    <!-- Top Info Bar -->
-    <div class="bg-emerald-950 text-emerald-100 text-xs py-2 border-b border-emerald-900">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center justify-between gap-2">
-        <div class="flex flex-wrap items-center gap-4">
+    <!-- Top Utility Bar -->
+    <div class="bg-emerald-950 text-emerald-100 text-xs border-b border-emerald-900">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-2">
+        <div class="flex flex-wrap items-center gap-x-4 gap-y-1 text-emerald-200/90">
           <span class="inline-flex items-center gap-1.5">
             <i data-lucide="map-pin" class="w-3.5 h-3.5 text-gold-300"></i>
             <span>Manggahang, Baleendah, Kab. Bandung</span>
           </span>
-          <span class="hidden sm:inline-flex items-center gap-1.5">
+          <a href="mailto:ypialanijiyyah@gmail.com" class="hidden sm:inline-flex items-center gap-1.5 hover:text-gold-300 transition">
             <i data-lucide="mail" class="w-3.5 h-3.5 text-gold-300"></i>
             <span>ypialanijiyyah@gmail.com</span>
-          </span>
+          </a>
         </div>
-        <div class="flex items-center gap-4">
-          <span class="hidden md:inline text-gold-300 font-medium">Yayasan Pendidikan Islam Al-Anijiyyah &bull; Berdiri 1 Maret 1988</span>
+        <div class="flex items-center gap-3 sm:gap-4">
+          <span class="hidden lg:inline text-gold-300 font-medium">Yayasan Pendidikan Islam Al-Anijiyyah &bull; Berdiri 1 Maret 1988</span>
+          <!-- Logo Media Sosial Resmi di Bar Atas -->
+          <div class="flex items-center gap-1.5 border-r border-emerald-800 pr-3">
+            <a href="https://www.instagram.com/mathlaulhudabaleendah?cnvx=dWN6NXJ2MHAzZWc=" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram Mathla'ul Huda" class="w-6 h-6 rounded-md bg-emerald-900/90 hover:bg-gold-500 hover:text-emerald-950 flex items-center justify-center transition">
+              <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+            <a href="https://www.facebook.com/share/18vxhEkqTc/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook Mathla'ul Huda" class="w-6 h-6 rounded-md bg-emerald-900/90 hover:bg-gold-500 hover:text-emerald-950 flex items-center justify-center transition">
+              <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/>
+              </svg>
+            </a>
+            <a href="https://youtube.com/@mathlaulhudabaleendahoffic5749?si=uTk48uUxHPrkgJ4w" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube Mathla'ul Huda" class="w-6 h-6 rounded-md bg-emerald-900/90 hover:bg-gold-500 hover:text-emerald-950 flex items-center justify-center transition">
+              <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+              </svg>
+            </a>
+            <a href="https://www.tiktok.com/@mathla1988?_r=1&_t=ZS-9BkthLMuGlc" target="_blank" rel="noopener noreferrer" aria-label="TikTok" title="TikTok Mathla'ul Huda" class="w-6 h-6 rounded-md bg-emerald-900/90 hover:bg-gold-500 hover:text-emerald-950 flex items-center justify-center transition">
+              <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+              </svg>
+            </a>
+          </div>
           <button type="button" onclick="navigateTo('admin-login')" class="inline-flex items-center gap-1 text-emerald-200 hover:text-gold-300 transition font-medium">
             <i data-lucide="shield-check" class="w-3.5 h-3.5"></i>
             <span>Portal Admin</span>
@@ -143,10 +167,7 @@
           <a href="#beranda" class="flex items-center gap-3 group shrink-0 max-w-[78%] sm:max-w-none">
             <!-- Gambar Logo Banner Kustom (muncul otomatis jika file logo-header.jpg ada di GitHub atau diunggah via Admin) -->
             <img id="navbar-custom-logo"
-                 src="./logo-header.jpg"
                  alt="Pondok Modern Mathlaul Huda"
-                 onload="onNavbarCustomLogoLoad()"
-                 onerror="onNavbarCustomLogoError()"
                  class="hidden h-12 sm:h-16 w-auto object-contain rounded-lg" />
 
             <!-- Logo Vektor Resmi Bawaan (Replika Presisi Logo Mathlaul Huda) -->
@@ -178,16 +199,21 @@
 
           <!-- Desktop Menu -->
           <nav class="hidden xl:flex items-center gap-0.5">
-            <a href="#beranda" class="px-2.5 py-2 rounded-xl text-sm font-medium text-slate-700 hover:text-emerald-800 hover:bg-emerald-50 transition">Beranda</a>
-            <a href="#sejarah" class="px-2.5 py-2 rounded-xl text-sm font-medium text-slate-700 hover:text-emerald-800 hover:bg-emerald-50 transition">Sejarah</a>
-            <a href="#visi-misi" class="px-2.5 py-2 rounded-xl text-sm font-medium text-slate-700 hover:text-emerald-800 hover:bg-emerald-50 transition">Visi &amp; Nilai</a>
-            <a href="#kurikulum" class="px-2.5 py-2 rounded-xl text-sm font-medium text-slate-700 hover:text-emerald-800 hover:bg-emerald-50 transition">Kurikulum</a>
-            <a href="#aktivitas" class="px-2.5 py-2 rounded-xl text-sm font-medium text-slate-700 hover:text-emerald-800 hover:bg-emerald-50 transition">Jadwal</a>
-            <a href="#fasilitas" class="px-2.5 py-2 rounded-xl text-sm font-medium text-slate-700 hover:text-emerald-800 hover:bg-emerald-50 transition">Sarana</a>
-            <a href="#ekskul" class="px-2.5 py-2 rounded-xl text-sm font-medium text-slate-700 hover:text-emerald-800 hover:bg-emerald-50 transition">Ekskul</a>
-            <a href="#alumni" class="px-2.5 py-2 rounded-xl text-sm font-medium text-slate-700 hover:text-emerald-800 hover:bg-emerald-50 transition">Alumni</a>
-            <a href="#berita" class="px-2.5 py-2 rounded-xl text-sm font-medium text-slate-700 hover:text-emerald-800 hover:bg-emerald-50 transition">Berita</a>
-            <a href="#ppdb" class="ml-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-emerald-800 to-emerald-700 hover:from-emerald-900 hover:to-emerald-800 text-white text-sm font-semibold shadow-md transition inline-flex items-center gap-2">
+            <a href="#beranda" class="px-1.5 2xl:px-2 py-2 rounded-xl text-xs 2xl:text-[13px] font-medium text-slate-700 hover:text-emerald-800 hover:bg-emerald-50 transition whitespace-nowrap">Beranda</a>
+            <a href="#sejarah" class="px-1.5 2xl:px-2 py-2 rounded-xl text-xs 2xl:text-[13px] font-medium text-slate-700 hover:text-emerald-800 hover:bg-emerald-50 transition whitespace-nowrap">Sejarah</a>
+            <a href="#visi-misi" class="px-1.5 2xl:px-2 py-2 rounded-xl text-xs 2xl:text-[13px] font-medium text-slate-700 hover:text-emerald-800 hover:bg-emerald-50 transition whitespace-nowrap">Visi &amp; Nilai</a>
+            <a href="#kurikulum" class="px-1.5 2xl:px-2 py-2 rounded-xl text-xs 2xl:text-[13px] font-medium text-slate-700 hover:text-emerald-800 hover:bg-emerald-50 transition whitespace-nowrap">Kurikulum</a>
+            <a href="#aktivitas" class="px-1.5 2xl:px-2 py-2 rounded-xl text-xs 2xl:text-[13px] font-medium text-slate-700 hover:text-emerald-800 hover:bg-emerald-50 transition whitespace-nowrap">Jadwal</a>
+            <a href="#fasilitas" class="px-1.5 2xl:px-2 py-2 rounded-xl text-xs 2xl:text-[13px] font-medium text-slate-700 hover:text-emerald-800 hover:bg-emerald-50 transition whitespace-nowrap">Sarana</a>
+            <a href="#ekskul" class="px-1.5 2xl:px-2 py-2 rounded-xl text-xs 2xl:text-[13px] font-medium text-slate-700 hover:text-emerald-800 hover:bg-emerald-50 transition whitespace-nowrap">Ekskul</a>
+            <a href="#prestasi" class="px-1.5 2xl:px-2 py-2 rounded-xl text-xs 2xl:text-[13px] font-medium text-slate-700 hover:text-emerald-800 hover:bg-emerald-50 transition whitespace-nowrap">Prestasi</a>
+            <a href="#alumni" class="px-1.5 2xl:px-2 py-2 rounded-xl text-xs 2xl:text-[13px] font-medium text-slate-700 hover:text-emerald-800 hover:bg-emerald-50 transition whitespace-nowrap">Alumni</a>
+            <a href="#berita" class="px-1.5 2xl:px-2 py-2 rounded-xl text-xs 2xl:text-[13px] font-medium text-slate-700 hover:text-emerald-800 hover:bg-emerald-50 transition whitespace-nowrap">Berita</a>
+            <a id="nav-hubungi-kami" href="#hubungi-kami" onclick="openWhatsappContact(event)" class="px-2 py-2 rounded-xl text-xs 2xl:text-[13px] font-semibold text-emerald-800 hover:bg-emerald-50 transition inline-flex items-center gap-1 whitespace-nowrap">
+              <i data-lucide="message-circle" class="w-4 h-4 text-emerald-700"></i>
+              <span>Hubungi Kami</span>
+            </a>
+            <a href="#ppdb" class="ml-1 px-3.5 2xl:px-4 py-2.5 rounded-xl bg-gradient-to-r from-emerald-800 to-emerald-700 hover:from-emerald-900 hover:to-emerald-800 text-white text-xs 2xl:text-sm font-semibold shadow-md transition inline-flex items-center gap-1.5 whitespace-nowrap">
               <i data-lucide="user-plus" class="w-4 h-4 text-gold-300"></i>
               <span>PPDB</span>
             </a>
@@ -209,8 +235,13 @@
         <a href="#aktivitas" onclick="toggleMobileNav(false)" class="block px-4 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-emerald-50 hover:text-emerald-900">TengKo &amp; Jadwal Santri</a>
         <a href="#fasilitas" onclick="toggleMobileNav(false)" class="block px-4 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-emerald-50 hover:text-emerald-900">Sarana &amp; Prasarana</a>
         <a href="#ekskul" onclick="toggleMobileNav(false)" class="block px-4 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-emerald-50 hover:text-emerald-900">Ekstrakurikuler</a>
+        <a href="#prestasi" onclick="toggleMobileNav(false)" class="block px-4 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-emerald-50 hover:text-emerald-900">Prestasi Santri</a>
         <a href="#alumni" onclick="toggleMobileNav(false)" class="block px-4 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-emerald-50 hover:text-emerald-900">Direktori Alumni</a>
         <a href="#berita" onclick="toggleMobileNav(false)" class="block px-4 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-emerald-50 hover:text-emerald-900">Berita &amp; Kegiatan Santri</a>
+        <a id="mobile-hubungi-kami" href="#hubungi-kami" onclick="toggleMobileNav(false); openWhatsappContact(event)" class="flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold text-emerald-800 bg-emerald-50 hover:bg-emerald-100">
+          <i data-lucide="message-circle" class="w-4 h-4 text-emerald-700"></i>
+          <span>Hubungi Kami (WhatsApp)</span>
+        </a>
         <a href="#ppdb" onclick="toggleMobileNav(false)" class="block px-4 py-3 rounded-xl bg-emerald-800 text-white text-center text-sm font-bold shadow">Daftar Santri Baru (PPDB)</a>
       </div>
     </header>
@@ -723,6 +754,39 @@
       </div>
     </section>
 
+    <!-- 6B. PRESTASI SANTRI & PESANTREN (DIUNGGAH KHUSUS OLEH ADMIN) -->
+    <section id="prestasi" class="py-20 sm:py-24 bg-white border-b border-emerald-100">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-5 mb-10">
+          <div class="space-y-3 max-w-2xl">
+            <span class="inline-block px-4 py-1 rounded-full bg-gold-100 text-gold-800 text-xs font-bold uppercase tracking-widest">Capaian &amp; Penghargaan</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-emerald-950">Prestasi Santri &amp; Pesantren</h2>
+            <p class="text-slate-600 text-sm sm:text-base">
+              Deretan prestasi akademik, keagamaan, bahasa, kesenian, dan kepramukaan yang diraih santri Pondok Pesantren Modern Mathla'ul Huda.
+            </p>
+          </div>
+          <!-- Tombol Navigasi Geser Kiri / Kanan untuk Slider Prestasi -->
+          <div class="flex items-center gap-2.5 self-start sm:self-end shrink-0">
+            <button type="button" onclick="scrollPrestasiSlider(-1)" aria-label="Geser Prestasi ke Kiri"
+                    class="w-11 h-11 rounded-full bg-slate-50 border border-emerald-200 hover:bg-emerald-800 hover:text-white text-emerald-900 flex items-center justify-center shadow-sm transition">
+              <i data-lucide="chevron-left" class="w-5 h-5"></i>
+            </button>
+            <button type="button" onclick="scrollPrestasiSlider(1)" aria-label="Geser Prestasi ke Kanan"
+                    class="w-11 h-11 rounded-full bg-slate-50 border border-emerald-200 hover:bg-emerald-800 hover:text-white text-emerald-900 flex items-center justify-center shadow-sm transition">
+              <i data-lucide="chevron-right" class="w-5 h-5"></i>
+            </button>
+          </div>
+        </div>
+
+        <div id="public-prestasi-grid" class="flex gap-5 sm:gap-6 overflow-x-auto snap-x snap-mandatory scroll-smooth pb-4 -mx-4 px-4 sm:mx-0 sm:px-0 no-scrollbar"></div>
+
+        <div class="mt-3 flex items-center justify-center gap-1.5 text-xs text-slate-400 font-medium sm:hidden">
+          <i data-lucide="move-horizontal" class="w-4 h-4 text-emerald-700"></i>
+          <span>Geser ke samping untuk melihat prestasi lainnya</span>
+        </div>
+      </div>
+    </section>
+
     <!-- 7. DATA ALUMNI & TESTIMONI CAROUSEL -->
     <section id="alumni" class="py-20 sm:py-24 bg-slate-50">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -982,25 +1046,61 @@
         <div class="grid lg:grid-cols-12 gap-10 pb-12 border-b border-emerald-900">
           <div class="lg:col-span-4 space-y-4">
             <div class="flex items-center gap-3">
-              <div class="w-11 h-11 rounded-2xl bg-emerald-900 border border-gold-400/50 flex items-center justify-center">
+              <div class="w-11 h-11 rounded-2xl bg-emerald-900 border border-gold-400/50 flex items-center justify-center shrink-0">
                 <i data-lucide="book-open-check" class="w-6 h-6 text-gold-300"></i>
               </div>
               <div>
-                <div class="font-serif font-bold text-lg text-white leading-tight">Pondok Pesantren Modern Mathla'ul Huda</div>
-                <div class="text-xs text-gold-300">Yayasan Pendidikan Islam Al-Anijiyyah</div>
+                <div class="font-serif font-bold text-lg text-white leading-tight">Pondok Pesantren Modern</div>
+                <div class="text-xs font-bold tracking-wider uppercase text-gold-300">Mathla'ul Huda</div>
               </div>
             </div>
-            <p class="text-sm text-emerald-200/85 leading-relaxed">
-              Jl. Cimuncang No. 01, Pasarkemis, Kel. Manggahang, Kec. Baleendah, Kabupaten Bandung, Jawa Barat 40375.
+            <p class="text-sm text-emerald-200/80 leading-relaxed">
+              Lembaga pendidikan Islam berbasis pesantren alumni Gontor di bawah naungan Yayasan Pendidikan Islam Al-Anijiyyah sejak 1 Maret 1988.
             </p>
-            <div class="space-y-2 text-sm">
-              <div class="flex items-center gap-2.5"><i data-lucide="mail" class="w-4 h-4 text-gold-300"></i> ypialanijiyyah@gmail.com</div>
-              <div class="flex items-center gap-2.5"><i data-lucide="map-pin" class="w-4 h-4 text-gold-300"></i> Baleendah, Kabupaten Bandung, Jawa Barat</div>
+            <div class="space-y-2 text-xs text-emerald-200/90">
+              <div class="flex items-start gap-2">
+                <i data-lucide="map-pin" class="w-4 h-4 text-gold-300 shrink-0 mt-0.5"></i>
+                <span>Jl. Cimuncang No. 01, Pasarkemis, Kel. Manggahang, Kec. Baleendah, Kabupaten Bandung, Jawa Barat 40375</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <i data-lucide="mail" class="w-4 h-4 text-gold-300 shrink-0"></i>
+                <a href="mailto:ypialanijiyyah@gmail.com" class="hover:text-gold-300 transition">ypialanijiyyah@gmail.com</a>
+              </div>
+              <div id="footer-wa-row" class="hidden items-center gap-2">
+                <i data-lucide="message-circle" class="w-4 h-4 text-gold-300 shrink-0"></i>
+                <a id="footer-wa-link" href="#" target="_blank" rel="noopener noreferrer" class="hover:text-gold-300 transition font-medium"></a>
+              </div>
             </div>
-            <div class="flex items-center gap-2.5 pt-2">
-              <a href="#beranda" aria-label="Instagram" class="w-9 h-9 rounded-xl bg-emerald-900 hover:bg-gold-500 hover:text-emerald-950 flex items-center justify-center transition"><i data-lucide="instagram" class="w-4 h-4"></i></a>
-              <a href="#beranda" aria-label="YouTube" class="w-9 h-9 rounded-xl bg-emerald-900 hover:bg-gold-500 hover:text-emerald-950 flex items-center justify-center transition"><i data-lucide="youtube" class="w-4 h-4"></i></a>
-              <a href="#beranda" aria-label="Facebook" class="w-9 h-9 rounded-xl bg-emerald-900 hover:bg-gold-500 hover:text-emerald-950 flex items-center justify-center transition"><i data-lucide="facebook" class="w-4 h-4"></i></a>
+            <div class="pt-2">
+              <div class="text-xs font-semibold uppercase tracking-wider text-gold-300 mb-2.5">Media Sosial Resmi</div>
+              <div class="flex flex-wrap items-center gap-2.5">
+                <a href="https://www.instagram.com/mathlaulhudabaleendah?cnvx=dWN6NXJ2MHAzZWc=" target="_blank" rel="noopener noreferrer" aria-label="Instagram Mathla'ul Huda" title="Instagram" class="inline-flex items-center gap-2 px-3 py-2 rounded-xl bg-emerald-900 hover:bg-gold-500 hover:text-emerald-950 text-xs font-semibold transition">
+                  <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                  </svg>
+                  <span>Instagram</span>
+                </a>
+                <a href="https://www.facebook.com/share/18vxhEkqTc/" target="_blank" rel="noopener noreferrer" aria-label="Facebook Mathla'ul Huda" title="Facebook" class="inline-flex items-center gap-2 px-3 py-2 rounded-xl bg-emerald-900 hover:bg-gold-500 hover:text-emerald-950 text-xs font-semibold transition">
+                  <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/>
+                  </svg>
+                  <span>Facebook</span>
+                </a>
+                <a href="https://youtube.com/@mathlaulhudabaleendahoffic5749?si=uTk48uUxHPrkgJ4w" target="_blank" rel="noopener noreferrer" aria-label="YouTube Mathla'ul Huda" title="YouTube" class="inline-flex items-center gap-2 px-3 py-2 rounded-xl bg-emerald-900 hover:bg-gold-500 hover:text-emerald-950 text-xs font-semibold transition">
+                  <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                  </svg>
+                  <span>YouTube</span>
+                </a>
+                <a href="https://www.tiktok.com/@mathla1988?_r=1&_t=ZS-9BkthLMuGlc" target="_blank" rel="noopener noreferrer" aria-label="TikTok Mathla'ul Huda" title="TikTok" class="inline-flex items-center gap-2 px-3 py-2 rounded-xl bg-emerald-900 hover:bg-gold-500 hover:text-emerald-950 text-xs font-semibold transition">
+                  <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+                  </svg>
+                  <span>TikTok</span>
+                </a>
+              </div>
             </div>
           </div>
 
@@ -1013,8 +1113,15 @@
               <li><a href="#aktivitas" class="hover:text-gold-300 transition">TengKo &amp; Jadwal Santri</a></li>
               <li><a href="#fasilitas" class="hover:text-gold-300 transition">Sarana &amp; Prasarana</a></li>
               <li><a href="#ekskul" class="hover:text-gold-300 transition">Ekstrakurikuler</a></li>
+              <li><a href="#prestasi" class="hover:text-gold-300 transition">Prestasi Santri</a></li>
               <li><a href="#berita" class="hover:text-gold-300 transition">Berita &amp; Kegiatan Santri</a></li>
               <li><a href="#ppdb" class="hover:text-gold-300 transition font-semibold text-gold-300">Pendaftaran PPDB Online</a></li>
+              <li>
+                <a id="footer-hubungi-kami" href="#hubungi-kami" onclick="openWhatsappContact(event)" class="inline-flex items-center gap-1.5 hover:text-gold-300 transition font-semibold text-emerald-100">
+                  <i data-lucide="message-circle" class="w-4 h-4 text-gold-300"></i>
+                  <span>Hubungi Kami (WhatsApp)</span>
+                </a>
+              </li>
             </ul>
           </div>
 
@@ -1137,6 +1244,10 @@
           <i data-lucide="images" class="w-4 h-4"></i>
           <span>Kegiatan &amp; Galeri Foto</span>
         </button>
+        <button type="button" id="nav-admin-prestasi" onclick="switchAdminSection('prestasi')" class="admin-nav-btn w-full flex items-center gap-3 px-4 py-3 rounded-xl font-medium text-emerald-200 hover:bg-emerald-900 transition">
+          <i data-lucide="trophy" class="w-4 h-4"></i>
+          <span>Prestasi Santri</span>
+        </button>
         <button type="button" id="nav-admin-fasekskul" onclick="switchAdminSection('fasekskul')" class="admin-nav-btn w-full flex items-center gap-3 px-4 py-3 rounded-xl font-medium text-emerald-200 hover:bg-emerald-900 transition">
           <i data-lucide="building-2" class="w-4 h-4"></i>
           <span>Sarana &amp; Ekskul</span>
@@ -1201,6 +1312,10 @@
                 <i data-lucide="upload-cloud" class="w-3.5 h-3.5 text-gold-300"></i>
                 <span>Upload Berita / Kegiatan</span>
               </button>
+              <button type="button" onclick="openPrestasiFormModal()" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gold-500 hover:bg-gold-600 text-emerald-950 text-xs font-bold transition shadow-sm">
+                <i data-lucide="trophy" class="w-3.5 h-3.5"></i>
+                <span>Upload Prestasi</span>
+              </button>
               <button type="button" onclick="seedInitialFirestoreData(true)" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-emerald-300 bg-emerald-50 hover:bg-emerald-100 text-emerald-900 text-xs font-bold transition shadow-sm">
                 <i data-lucide="refresh-cw" class="w-3.5 h-3.5 text-emerald-700"></i>
                 <span>Sinkronkan Data Profil Resmi</span>
@@ -1257,7 +1372,29 @@
             </div>
           </div>
 
-          <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+          <!-- Pengaturan Nomor WhatsApp Konfirmasi PPDB & Hubungi Kami -->
+          <div class="bg-white rounded-2xl border border-emerald-200 shadow-sm p-5 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+            <div class="flex items-start gap-3.5">
+              <div class="w-11 h-11 rounded-xl bg-emerald-50 text-emerald-800 flex items-center justify-center shrink-0">
+                <i data-lucide="message-circle" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h2 class="font-bold text-emerald-950 text-sm">Nomor WhatsApp Hubungi Kami &amp; Panitia PPDB</h2>
+                <p class="text-xs text-slate-500 mt-0.5">Nomor ini otomatis digunakan pada menu <strong>Hubungi Kami</strong>, tombol <strong>Konfirmasi via WhatsApp</strong> setelah pendaftaran PPDB, serta kontak footer.</p>
+                <div id="admin-wa-status" class="text-[11px] font-semibold text-amber-700 mt-1">Belum diatur — masukkan nomor WhatsApp resmi panitia</div>
+              </div>
+            </div>
+            <form onsubmit="saveContactSettings(event)" class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2 shrink-0 w-full lg:w-auto">
+              <input id="admin-wa-input" type="tel" required placeholder="Contoh: 081234567890"
+                     class="px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs font-medium focus:outline-none focus:ring-2 focus:ring-emerald-600 sm:w-52" />
+              <button type="submit" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-800 hover:bg-emerald-900 text-white text-xs font-bold transition shrink-0">
+                <i data-lucide="save" class="w-3.5 h-3.5 text-gold-300"></i>
+                <span>Simpan No. WA</span>
+              </button>
+            </form>
+          </div>
+
+          <div class="grid grid-cols-2 lg:grid-cols-5 gap-4">
             <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
               <div class="text-xs font-semibold text-slate-500">Total Pendaftar PPDB</div>
               <div id="stat-ppdb-count" class="font-serif text-3xl font-bold text-emerald-900 mt-1">0</div>
@@ -1267,10 +1404,14 @@
               <div id="stat-activities-count" class="font-serif text-3xl font-bold text-gold-600 mt-1">0</div>
             </div>
             <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+              <div class="text-xs font-semibold text-slate-500">Prestasi Santri</div>
+              <div id="stat-prestasi-count" class="font-serif text-3xl font-bold text-gold-600 mt-1">0</div>
+            </div>
+            <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
               <div class="text-xs font-semibold text-slate-500">Total Data Alumni</div>
               <div id="stat-alumni-count" class="font-serif text-3xl font-bold text-emerald-900 mt-1">0</div>
             </div>
-            <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
+            <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm col-span-2 lg:col-span-1">
               <div class="text-xs font-semibold text-slate-500">Sarana &amp; Ekskul</div>
               <div id="stat-fasekskul-count" class="font-serif text-3xl font-bold text-slate-800 mt-1">0</div>
             </div>
@@ -1417,6 +1558,20 @@
             </button>
           </div>
           <div id="admin-alumni-list" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+        </section>
+
+        <!-- SECTION 7: MANAJEMEN PRESTASI SANTRI (KHUSUS ADMIN) -->
+        <section id="admin-sec-prestasi" class="admin-section hidden space-y-6 fade-in">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <h1 class="font-serif text-2xl font-bold text-emerald-950">Prestasi Santri &amp; Pesantren</h1>
+              <p class="text-sm text-slate-500">Unggah, edit, atau hapus daftar prestasi santri. Perubahan langsung tampil di halaman publik.</p>
+            </div>
+            <button type="button" onclick="openPrestasiFormModal()" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-800 hover:bg-emerald-900 text-white text-xs font-bold shadow transition">
+              <i data-lucide="plus" class="w-4 h-4 text-gold-300"></i> <span>Tambah Prestasi Baru</span>
+            </button>
+          </div>
+          <div id="admin-prestasi-list" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
         </section>
 
       </main>
@@ -1724,6 +1879,80 @@
     </div>
   </div>
 
+  <!-- Modal 8B: Detail Prestasi Publik -->
+  <div id="prestasi-detail-modal" class="hidden fixed inset-0 z-[70] bg-black/70 backdrop-blur-sm items-center justify-center p-4 overflow-y-auto">
+    <div class="bg-white rounded-3xl max-w-2xl w-full overflow-hidden shadow-2xl my-8 fade-in">
+      <div class="relative">
+        <img id="modal-pres-photo" src="" alt="Foto Prestasi" class="w-full h-64 sm:h-72 object-cover bg-slate-200" />
+        <button type="button" onclick="closePrestasiModal()" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-black/60 hover:bg-black/80 text-white flex items-center justify-center transition">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div class="p-6 sm:p-8 space-y-3">
+        <div class="flex flex-wrap items-center gap-2 text-xs">
+          <span id="modal-pres-level" class="px-3 py-1 rounded-full bg-gold-100 text-gold-800 font-bold"></span>
+          <span id="modal-pres-date" class="text-slate-500 font-medium"></span>
+        </div>
+        <h3 id="modal-pres-title" class="font-serif text-2xl font-bold text-emerald-950"></h3>
+        <div class="inline-flex items-center gap-2 text-xs font-bold text-emerald-800 bg-emerald-50 px-3 py-1.5 rounded-xl">
+          <i data-lucide="award" class="w-4 h-4 text-gold-600"></i>
+          <span id="modal-pres-winner"></span>
+        </div>
+        <p id="modal-pres-desc" class="text-sm sm:text-base text-slate-600 leading-relaxed whitespace-pre-line pt-1"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 8C: Admin Form Prestasi Santri -->
+  <div id="admin-prestasi-form-modal" class="hidden fixed inset-0 z-[75] bg-black/60 backdrop-blur-sm items-center justify-center p-4 overflow-y-auto">
+    <div class="bg-white rounded-3xl max-w-xl w-full p-6 shadow-2xl my-8 fade-in">
+      <div class="flex items-center justify-between border-b border-slate-100 pb-4 mb-5">
+        <h3 id="pres-modal-heading" class="font-serif text-xl font-bold text-emerald-950">Tambah Prestasi Baru</h3>
+        <button type="button" onclick="closeModal('admin-prestasi-form-modal')" class="p-1.5 rounded-lg hover:bg-slate-100"><i data-lucide="x" class="w-5 h-5"></i></button>
+      </div>
+      <form onsubmit="savePrestasiForm(event)" class="space-y-4 text-sm">
+        <input id="pres-form-id" type="hidden" />
+        <div>
+          <label class="block text-xs font-bold text-slate-700 mb-1">Judul Prestasi / Penghargaan *</label>
+          <input id="pres-form-title" type="text" required placeholder="Contoh: Juara 1 Lomba Pidato Bahasa Arab" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200" />
+        </div>
+        <div class="grid sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">Nama Santri / Tim Peraih *</label>
+            <input id="pres-form-winner" type="text" required placeholder="Contoh: Ahmad Zaki / Tim Nasyid" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">Tingkat Kejuaraan *</label>
+            <select id="pres-form-level" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-white">
+              <option value="Internasional">Internasional</option>
+              <option value="Nasional">Nasional</option>
+              <option value="Provinsi">Provinsi</option>
+              <option value="Kabupaten / Kota">Kabupaten / Kota</option>
+              <option value="Kecamatan / Pesantren">Kecamatan / Pesantren</option>
+            </select>
+          </div>
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-700 mb-1">Tanggal / Tahun Prestasi *</label>
+          <input id="pres-form-date" type="date" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200" />
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-700 mb-1">Deskripsi / Keterangan *</label>
+          <textarea id="pres-form-desc" rows="3" required placeholder="Ceritakan ajang perlombaan dan capaian santri..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200"></textarea>
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-700 mb-1">URL Foto Dokumentasi / Piala atau Unggah Gambar</label>
+          <input id="pres-form-photo" type="text" placeholder="https://..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 mb-2" />
+          <input type="file" accept="image/*" onchange="handleSingleImageToInput(this, 'pres-form-photo')" class="w-full text-xs text-slate-500" />
+        </div>
+        <div class="flex justify-end gap-2 pt-2">
+          <button type="button" onclick="closeModal('admin-prestasi-form-modal')" class="px-4 py-2.5 rounded-xl border border-slate-200 text-xs font-semibold">Batal</button>
+          <button type="submit" class="px-5 py-2.5 rounded-xl bg-emerald-800 text-white text-xs font-bold">Simpan Prestasi</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
   <!-- Modal 9: Dialog Konfirmasi Kustom -->
   <div id="custom-confirm-modal" class="hidden fixed inset-0 z-[90] bg-black/60 backdrop-blur-sm items-center justify-center p-4">
     <div class="bg-white rounded-3xl max-w-sm w-full p-6 shadow-2xl fade-in">
@@ -2010,6 +2239,35 @@
           featured: true
         }
       ],
+      prestasi: [
+        {
+          id: 'pres-1',
+          title: 'Juara 1 Musabaqah Pidato Bahasa Arab (Khitobah)',
+          winner: 'Santri Delegasi Mathla\'ul Huda',
+          level: 'Provinsi',
+          date: '2026-10-18',
+          description: 'Meraih peringkat pertama pada ajang Festival Bahasa Arab & Kebudayaan Islam tingkat Provinsi Jawa Barat berkat pembiasaan Muhadloroh 3 bahasa di pondok.',
+          photo: 'https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?auto=format&fit=crop&w=800&q=80'
+        },
+        {
+          id: 'pres-2',
+          title: 'Juara 1 Musabaqah Hifdzil Qur\'an (MHQ) 10 Juz',
+          winner: 'Kafilah JQH Mathla\'ul Huda',
+          level: 'Kabupaten / Kota',
+          date: '2026-08-24',
+          description: 'Berhasil meraih predikat terbaik kategori Tahfidz 10 Juz pada Musabaqah Tilawatil Qur\'an tingkat Kabupaten Bandung.',
+          photo: 'https://images.unsplash.com/photo-1609599006353-e629aaabfeae?auto=format&fit=crop&w=800&q=80'
+        },
+        {
+          id: 'pres-3',
+          title: 'Juara Umum Lomba Ketangkasan Pramuka & PASSUS',
+          winner: 'Kontingen PASSUS Mathla\'ul Huda',
+          level: 'Provinsi',
+          date: '2026-05-12',
+          description: 'Memborong piala pionering, LKBB, dan kepemimpinan pada perkemahan akbar antar pondok pesantren se-Jawa Barat.',
+          photo: 'https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=800&q=80'
+        }
+      ],
       registrations: []
     };
 
@@ -2023,6 +2281,7 @@
     let brandingLogoUrl = '';
     const DEFAULT_HERO_CARD_IMAGE = 'https://images.unsplash.com/photo-1609599006353-e629aaabfeae?auto=format&fit=crop&w=900&q=80';
     let heroCardImageUrl = '';
+    let adminWhatsappNumber = '';
 
     // =========================================================================
     // 3. HELPER FUNCTIONS (SANITASI, FORMAT, MODAL, TOAST, KOMPRESI GAMBAR)
@@ -2203,6 +2462,17 @@
         (error) => handleListenerError('heroMedia', error)
       );
 
+      // Listener Nomor WhatsApp Panitia PPDB
+      onSnapshot(
+        getPublicDocRef('meta', 'contact'),
+        (snap) => {
+          const data = snap.exists() ? snap.data() : {};
+          adminWhatsappNumber = data.whatsappNumber || '';
+          applyWhatsappNumber(adminWhatsappNumber);
+        },
+        (error) => handleListenerError('contact', error)
+      );
+
       // Pasang semua real-time listener terlebih dahulu & selalu sinkronkan walau kosong
       onSnapshot(
         getPublicCollectionRef('kegiatan'),
@@ -2275,6 +2545,20 @@
         (error) => handleListenerError('alumni', error)
       );
 
+      onSnapshot(
+        getPublicCollectionRef('prestasi'),
+        (snapshot) => {
+          const items = snapshot.docs.map(d => ({ ...d.data(), id: d.id }));
+          items.sort((a, b) => (b.date || '').localeCompare(a.date || ''));
+          appData.prestasi = items;
+          renderPublicPrestasi();
+          renderAdminPrestasi();
+          renderAdminOverview();
+          lucide.createIcons();
+        },
+        (error) => handleListenerError('prestasi', error)
+      );
+
       // Auto-seed hanya sekali jika database benar-benar masih kosong & belum ditandai init
       if (!hasAttemptedAutoSeed) {
         hasAttemptedAutoSeed = true;
@@ -2282,14 +2566,15 @@
           const metaRef = getPublicDocRef('meta', 'init');
           const metaSnap = await getDoc(metaRef);
           if (!metaSnap.exists()) {
-            const [kegSnap, fasSnap, eksSnap, jadSnap, aluSnap] = await Promise.all([
+            const [kegSnap, fasSnap, eksSnap, jadSnap, aluSnap, presSnap] = await Promise.all([
               getDocs(getPublicCollectionRef('kegiatan')),
               getDocs(getPublicCollectionRef('fasilitas')),
               getDocs(getPublicCollectionRef('ekskul')),
               getDocs(getPublicCollectionRef('jadwal')),
-              getDocs(getPublicCollectionRef('alumni'))
+              getDocs(getPublicCollectionRef('alumni')),
+              getDocs(getPublicCollectionRef('prestasi'))
             ]);
-            const allEmpty = kegSnap.empty && fasSnap.empty && eksSnap.empty && jadSnap.empty && aluSnap.empty;
+            const allEmpty = kegSnap.empty && fasSnap.empty && eksSnap.empty && jadSnap.empty && aluSnap.empty && presSnap.empty;
             if (allEmpty) {
               await seedInitialFirestoreData(false);
             } else {
@@ -2324,7 +2609,7 @@
         if (!db) return;
         try {
           showToast('Menyinkronkan data profil resmi ke Cloud Firestore...', 'info');
-          const collectionsToReset = ['kegiatan', 'jadwal', 'fasilitas', 'ekskul', 'alumni'];
+          const collectionsToReset = ['kegiatan', 'jadwal', 'fasilitas', 'ekskul', 'alumni', 'prestasi'];
           for (const colName of collectionsToReset) {
             const existingSnap = await getDocs(getPublicCollectionRef(colName));
             await Promise.all(existingSnap.docs.map(d => deleteDoc(getPublicDocRef(colName, d.id))));
@@ -2336,6 +2621,7 @@
             ...DEFAULT_DATA.facilities.map(item => setDoc(getPublicDocRef('fasilitas', item.id), item)),
             ...DEFAULT_DATA.extracurriculars.map(item => setDoc(getPublicDocRef('ekskul', item.id), item)),
             ...DEFAULT_DATA.alumni.map(item => setDoc(getPublicDocRef('alumni', item.id), item)),
+            ...DEFAULT_DATA.prestasi.map(item => setDoc(getPublicDocRef('prestasi', item.id), item)),
             setDoc(getPublicDocRef('meta', 'init'), { seeded: true, profileVersion: 'official-2026', seededAt: new Date().toISOString() })
           ];
           await Promise.all(tasks);
@@ -2349,7 +2635,7 @@
       if (askConfirmation) {
         openConfirmModal(
           'Sinkronkan Data Profil Resmi',
-          'Sistem akan memperbarui Jadwal Harian, Sarana Prasarana, Ekstrakurikuler, Kegiatan, dan Alumni di database sesuai profil resmi Mathla\'ul Huda (Data Pendaftar PPDB tidak akan dihapus). Lanjutkan?',
+          'Sistem akan memperbarui Jadwal Harian, Sarana Prasarana, Ekstrakurikuler, Prestasi, Kegiatan, dan Alumni di database sesuai profil resmi Mathla\'ul Huda (Data Pendaftar PPDB tidak akan dihapus). Lanjutkan?',
           executeSeed
         );
       } else {
@@ -2477,17 +2763,42 @@
       }
     }
 
+    // Cek file logo-header.jpg secara aman hanya saat berjalan di domain web (bukan blob preview)
+    function checkRepoCustomLogo() {
+      if (window.location.protocol === 'blob:' || brandingLogoUrl) return;
+      const probe = new Image();
+      probe.onload = () => {
+        if (!brandingLogoUrl) {
+          const img = document.getElementById('navbar-custom-logo');
+          if (img) {
+            img.onload = onNavbarCustomLogoLoad;
+            img.onerror = onNavbarCustomLogoError;
+            img.src = './logo-header.jpg';
+          }
+        }
+      };
+      probe.onerror = () => {
+        onNavbarCustomLogoError();
+      };
+      probe.src = './logo-header.jpg';
+    }
+
     function applyBrandingLogo(url) {
       const img = document.getElementById('navbar-custom-logo');
       const svg = document.getElementById('navbar-svg-logo');
       const statusEl = document.getElementById('admin-logo-status');
       if (url && img && svg) {
+        img.onload = onNavbarCustomLogoLoad;
+        img.onerror = onNavbarCustomLogoError;
         img.src = url;
         img.classList.remove('hidden');
         svg.classList.add('hidden');
         if (statusEl) statusEl.textContent = 'Logo Gambar Kustom Aktif (Tersinkronisasi di Semua Perangkat)';
       } else {
         if (img && svg) {
+          img.onload = null;
+          img.onerror = null;
+          img.removeAttribute('src');
           img.classList.add('hidden');
           svg.classList.remove('hidden');
         }
@@ -2613,15 +2924,176 @@
       }
     }
 
+    function normalizeWhatsappNumber(raw) {
+      let digits = String(raw || '').replace(/\D/g, '');
+      if (!digits) return '';
+      if (digits.startsWith('0')) {
+        digits = '62' + digits.slice(1);
+      } else if (digits.startsWith('8')) {
+        digits = '62' + digits;
+      }
+      return digits;
+    }
+
+    function formatWhatsappDisplay(normalized) {
+      if (!normalized) return '';
+      return '+' + normalized;
+    }
+
+    function applyWhatsappNumber(num) {
+      const inputEl = document.getElementById('admin-wa-input');
+      const statusEl = document.getElementById('admin-wa-status');
+      const footerRow = document.getElementById('footer-wa-row');
+      const footerLink = document.getElementById('footer-wa-link');
+      const contactMenuLinks = [
+        document.getElementById('nav-hubungi-kami'),
+        document.getElementById('mobile-hubungi-kami'),
+        document.getElementById('footer-hubungi-kami')
+      ];
+
+      if (inputEl) inputEl.value = num || '';
+      if (statusEl) {
+        if (num) {
+          statusEl.textContent = `Nomor WhatsApp Aktif: ${formatWhatsappDisplay(num)} (Tersinkronisasi di Semua Perangkat)`;
+          statusEl.className = 'text-[11px] font-semibold text-emerald-700 mt-1';
+        } else {
+          statusEl.textContent = 'Belum diatur — masukkan nomor WhatsApp resmi panitia';
+          statusEl.className = 'text-[11px] font-semibold text-amber-700 mt-1';
+        }
+      }
+
+      const defaultMsg = encodeURIComponent(
+        "Assalamu'alaikum Wr. Wb. Admin Pondok Pesantren Modern Mathla'ul Huda Baleendah, saya ingin bertanya mengenai informasi pesantren / pendaftaran santri baru."
+      );
+      const waTargetHref = num ? `https://wa.me/${num}?text=${defaultMsg}` : '#hubungi-kami';
+      contactMenuLinks.forEach((linkEl) => {
+        if (linkEl) linkEl.href = waTargetHref;
+      });
+
+      if (footerRow && footerLink) {
+        if (num) {
+          footerRow.classList.remove('hidden');
+          footerRow.classList.add('flex');
+          footerLink.href = waTargetHref;
+          footerLink.textContent = `${formatWhatsappDisplay(num)} (WhatsApp Resmi)`;
+        } else {
+          footerRow.classList.add('hidden');
+          footerRow.classList.remove('flex');
+        }
+      }
+    }
+
+    function openWhatsappContact(e) {
+      if (e) e.preventDefault();
+      if (!adminWhatsappNumber) {
+        showToast('Nomor WhatsApp belum diatur oleh Admin. Silakan hubungi via email ypialanijiyyah@gmail.com.', 'info');
+        return;
+      }
+      const msg = encodeURIComponent(
+        "Assalamu'alaikum Wr. Wb. Admin Pondok Pesantren Modern Mathla'ul Huda Baleendah, saya ingin bertanya mengenai informasi pesantren / pendaftaran santri baru."
+      );
+      window.open(`https://wa.me/${adminWhatsappNumber}?text=${msg}`, '_blank', 'noopener,noreferrer');
+    }
+
+    async function saveContactSettings(e) {
+      e.preventDefault();
+      if (!requireAdminAuth('mengubah nomor WhatsApp PPDB')) return;
+      const inputEl = document.getElementById('admin-wa-input');
+      const normalized = normalizeWhatsappNumber(inputEl ? inputEl.value : '');
+      if (normalized.length < 10 || normalized.length > 15) {
+        showToast('Format nomor WhatsApp tidak valid. Contoh: 081234567890 atau 6281234567890.', 'error');
+        return;
+      }
+      try {
+        if (db) {
+          await setDoc(getPublicDocRef('meta', 'contact'), {
+            whatsappNumber: normalized,
+            updatedAt: new Date().toISOString()
+          });
+        }
+        adminWhatsappNumber = normalized;
+        applyWhatsappNumber(normalized);
+        showToast(`Nomor WhatsApp PPDB berhasil disimpan: ${formatWhatsappDisplay(normalized)}`, 'success');
+      } catch (err) {
+        showToast('Gagal menyimpan nomor WhatsApp: ' + err.message, 'error');
+      }
+    }
+
     function renderAllPublicSections() {
       renderPublicActivities();
       renderPublicSchedules();
       renderPublicFacilities();
       renderPublicEkskul();
+      renderPublicPrestasi();
       renderTestimonialCarousel();
       populateAlumniYearFilter();
       renderPublicAlumni();
       lucide.createIcons();
+    }
+
+    function scrollPrestasiSlider(direction) {
+      const container = document.getElementById('public-prestasi-grid');
+      if (!container) return;
+      const firstCard = container.querySelector('article');
+      const step = firstCard ? firstCard.offsetWidth + 24 : 340;
+      container.scrollBy({ left: direction * step, behavior: 'smooth' });
+    }
+
+    function renderPublicPrestasi() {
+      const grid = document.getElementById('public-prestasi-grid');
+      if (!grid) return;
+
+      const list = appData.prestasi || [];
+      if (!list.length) {
+        grid.innerHTML = `<div class="w-full bg-slate-50 rounded-3xl border border-emerald-100 py-12 text-center text-slate-500 text-sm">Belum ada data prestasi santri yang diunggah.</div>`;
+        return;
+      }
+
+      grid.innerHTML = list.map(p => {
+        const photo = p.photo || 'https://placehold.co/800x500/064e3b/ffffff?text=Prestasi+Santri';
+        return `
+          <article onclick="openPrestasiModal('${escapeHtml(p.id)}')" class="w-[84%] sm:w-[340px] lg:w-[365px] shrink-0 snap-start cursor-pointer group bg-slate-50 rounded-3xl overflow-hidden shadow-md hover:shadow-xl border border-emerald-100 hover:border-gold-300 transition flex flex-col">
+            <div class="relative h-48 overflow-hidden bg-emerald-950">
+              <img src="${escapeHtml(photo)}" alt="${escapeHtml(p.title)}"
+                   onerror="this.src='https://placehold.co/800x500/064e3b/ffffff?text=Prestasi+Santri'"
+                   class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+              <span class="absolute top-3 left-3 inline-flex items-center gap-1 px-3 py-1 rounded-full bg-gold-500 text-emerald-950 text-[11px] font-extrabold shadow">
+                <i data-lucide="trophy" class="w-3 h-3"></i> ${escapeHtml(p.level)}
+              </span>
+            </div>
+            <div class="p-6 flex-1 flex flex-col">
+              <div class="text-xs text-slate-400 font-medium mb-1.5">${formatDateIndo(p.date)}</div>
+              <h3 class="font-serif text-lg font-bold text-emerald-950 group-hover:text-emerald-700 transition mb-2 line-clamp-2">${escapeHtml(p.title)}</h3>
+              <div class="text-xs font-bold text-emerald-800 mb-2 flex items-center gap-1.5">
+                <i data-lucide="award" class="w-3.5 h-3.5 text-gold-600 shrink-0"></i>
+                <span class="truncate">${escapeHtml(p.winner)}</span>
+              </div>
+              <p class="text-sm text-slate-600 line-clamp-3 flex-1 mb-4">${escapeHtml(p.description)}</p>
+              <span class="inline-flex items-center gap-1.5 text-xs font-bold text-emerald-800">
+                <span>Lihat Detail Prestasi</span>
+                <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-1 transition"></i>
+              </span>
+            </div>
+          </article>
+        `;
+      }).join('');
+      lucide.createIcons();
+    }
+
+    function openPrestasiModal(id) {
+      const p = (appData.prestasi || []).find(item => item.id === id);
+      if (!p) return;
+      document.getElementById('modal-pres-photo').src = p.photo || 'https://placehold.co/800x500/064e3b/ffffff?text=Prestasi+Santri';
+      document.getElementById('modal-pres-level').textContent = `Tingkat ${p.level}`;
+      document.getElementById('modal-pres-date').textContent = formatDateIndo(p.date);
+      document.getElementById('modal-pres-title').textContent = p.title;
+      document.getElementById('modal-pres-winner').textContent = p.winner;
+      document.getElementById('modal-pres-desc').textContent = p.description;
+      openModal('prestasi-detail-modal');
+    }
+
+    function closePrestasiModal() {
+      closeModal('prestasi-detail-modal');
     }
 
     function scrollBeritaSlider(direction) {
@@ -2980,7 +3452,19 @@
       const waMsg = encodeURIComponent(
         `Assalamu'alaikum Wr. Wb. Panitia PPDB Pondok Pesantren Modern Mathla'ul Huda Baleendah.\n\nSaya telah mengisi formulir pendaftaran online:\n- No. Registrasi: *${regId}*\n- Nama Calon Santri: *${nama}*\n- Jenjang Pilihan: *${jenjang}*\n- Asal Sekolah: ${asalSekolah}\n\nMohon informasi langkah verifikasi selanjutnya. Terima kasih.`
       );
-      document.getElementById('slip-wa-link').href = `https://wa.me/6281234567890?text=${waMsg}`;
+      const waLinkEl = document.getElementById('slip-wa-link');
+      if (adminWhatsappNumber) {
+        waLinkEl.href = `https://wa.me/${adminWhatsappNumber}?text=${waMsg}`;
+        waLinkEl.onclick = null;
+        waLinkEl.classList.remove('opacity-60');
+      } else {
+        waLinkEl.href = '#ppdb';
+        waLinkEl.onclick = (ev) => {
+          ev.preventDefault();
+          showToast('Nomor WhatsApp panitia PPDB belum diatur oleh Admin.', 'info');
+        };
+        waLinkEl.classList.add('opacity-60');
+      }
 
       openModal('ppdb-success-modal');
 
@@ -3055,6 +3539,7 @@
       renderAdminOverview();
       renderAdminPPDB();
       renderAdminActivities();
+      renderAdminPrestasi();
       renderAdminFacilities();
       renderAdminEkskul();
       renderAdminSchedules();
@@ -3065,12 +3550,14 @@
     function renderAdminOverview() {
       const statPpdb = document.getElementById('stat-ppdb-count');
       const statAct = document.getElementById('stat-activities-count');
+      const statPres = document.getElementById('stat-prestasi-count');
       const statAlu = document.getElementById('stat-alumni-count');
       const statFas = document.getElementById('stat-fasekskul-count');
       if (!statPpdb) return;
 
       statPpdb.textContent = appData.registrations.length;
       statAct.textContent = appData.activities.length;
+      if (statPres) statPres.textContent = (appData.prestasi || []).length;
       statAlu.textContent = appData.alumni.length;
       statFas.textContent = appData.facilities.length + appData.extracurriculars.length;
 
@@ -3687,6 +4174,89 @@
       });
     }
 
+    // --- PRESTASI SANTRI CRUD (KHUSUS ADMIN) ---
+    function renderAdminPrestasi() {
+      const grid = document.getElementById('admin-prestasi-list');
+      if (!grid) return;
+      const list = appData.prestasi || [];
+      if (!list.length) {
+        grid.innerHTML = `<div class="col-span-full bg-white rounded-2xl border border-slate-200 p-8 text-center text-slate-400 text-sm">Belum ada data prestasi santri. Klik "Tambah Prestasi Baru" untuk mengunggah.</div>`;
+        return;
+      }
+      grid.innerHTML = list.map(p => `
+        <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm flex flex-col">
+          <img src="${escapeHtml(p.photo || 'https://placehold.co/600x400/064e3b/ffffff?text=Prestasi')}"
+               alt="${escapeHtml(p.title)}" class="w-full h-40 object-cover bg-slate-100" />
+          <div class="p-4 flex-1 flex flex-col">
+            <div class="flex items-center justify-between gap-2 mb-1">
+              <span class="px-2.5 py-0.5 rounded-full bg-gold-100 text-gold-800 text-[10px] font-bold">${escapeHtml(p.level)}</span>
+              <span class="text-[11px] text-slate-400">${formatDateIndo(p.date)}</span>
+            </div>
+            <h4 class="font-bold text-slate-900 text-sm mb-1 line-clamp-2">${escapeHtml(p.title)}</h4>
+            <div class="text-xs font-semibold text-emerald-700 mb-1.5 truncate">${escapeHtml(p.winner)}</div>
+            <p class="text-xs text-slate-500 line-clamp-2 flex-1 mb-3">${escapeHtml(p.description)}</p>
+            <div class="flex justify-end gap-1.5 pt-2 border-t border-slate-100">
+              <button type="button" onclick="openPrestasiFormModal('${escapeHtml(p.id)}')" class="px-3 py-1.5 rounded-lg bg-emerald-50 text-emerald-800 text-xs font-bold">Edit</button>
+              <button type="button" onclick="deletePrestasi('${escapeHtml(p.id)}')" class="px-3 py-1.5 rounded-lg bg-red-50 text-red-700 text-xs font-bold">Hapus</button>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function openPrestasiFormModal(id = '') {
+      if (!requireAdminAuth('mengunggah atau mengedit prestasi santri')) return;
+      const p = id ? (appData.prestasi || []).find(x => x.id === id) : null;
+      document.getElementById('pres-modal-heading').textContent = p ? 'Edit Prestasi Santri' : 'Tambah Prestasi Baru';
+      document.getElementById('pres-form-id').value = p ? p.id : '';
+      document.getElementById('pres-form-title').value = p ? p.title : '';
+      document.getElementById('pres-form-winner').value = p ? p.winner : '';
+      document.getElementById('pres-form-level').value = p ? p.level : 'Provinsi';
+      document.getElementById('pres-form-date').value = p ? p.date : new Date().toISOString().slice(0, 10);
+      document.getElementById('pres-form-desc').value = p ? p.description : '';
+      document.getElementById('pres-form-photo').value = p ? p.photo : '';
+      openModal('admin-prestasi-form-modal');
+    }
+
+    async function savePrestasiForm(e) {
+      e.preventDefault();
+      if (!requireAdminAuth('menyimpan prestasi santri')) return;
+      const id = document.getElementById('pres-form-id').value || `pres-${Date.now()}`;
+      const payload = {
+        id,
+        title: document.getElementById('pres-form-title').value.trim(),
+        winner: document.getElementById('pres-form-winner').value.trim(),
+        level: document.getElementById('pres-form-level').value,
+        date: document.getElementById('pres-form-date').value,
+        description: document.getElementById('pres-form-desc').value.trim(),
+        photo: document.getElementById('pres-form-photo').value.trim() || 'https://placehold.co/800x500/064e3b/ffffff?text=Prestasi+Santri'
+      };
+      try {
+        if (db) await setDoc(getPublicDocRef('prestasi', id), payload);
+        closeModal('admin-prestasi-form-modal');
+        showToast('Data prestasi santri berhasil disimpan & dipublikasikan!', 'success');
+      } catch (err) {
+        showToast('Gagal menyimpan prestasi: ' + err.message, 'error');
+      }
+    }
+
+    function deletePrestasi(id) {
+      if (!requireAdminAuth('menghapus prestasi santri')) return;
+      openConfirmModal('Hapus Prestasi', 'Data prestasi ini akan dihapus dari halaman publik. Lanjutkan?', async () => {
+        try {
+          if (db) await deleteDoc(getPublicDocRef('prestasi', id));
+          appData.prestasi = (appData.prestasi || []).filter(p => p.id !== id);
+          renderPublicPrestasi();
+          renderAdminPrestasi();
+          renderAdminOverview();
+          lucide.createIcons();
+          showToast('Data prestasi berhasil dihapus.', 'success');
+        } catch (err) {
+          showToast('Gagal menghapus prestasi: ' + err.message, 'error');
+        }
+      });
+    }
+
     // =========================================================================
     // 9. EXPOSE HANDLERS KE GLOBAL WINDOW & BOOTSTRAP APLIKASI
     // =========================================================================
@@ -3699,10 +4269,15 @@
       resetBrandLogo,
       handleHeroCardImageUpload,
       resetHeroCardImage,
+      openWhatsappContact,
+      saveContactSettings,
       scrollBeritaSlider,
+      scrollPrestasiSlider,
       openActivityModal,
       setActiveActivityModalPhoto,
       closeActivityModal,
+      openPrestasiModal,
+      closePrestasiModal,
       filterEkskul,
       prevTestimonial,
       nextTestimonial,
@@ -3729,6 +4304,9 @@
       removeTempActivityPhoto,
       saveActivityForm,
       deleteActivity,
+      openPrestasiFormModal,
+      savePrestasiForm,
+      deletePrestasi,
       handleSingleImageToInput,
       openFacilityFormModal,
       saveFacilityForm,
@@ -3752,6 +4330,7 @@
 
     // Render awal & jalankan Firebase
     renderAllPublicSections();
+    checkRepoCustomLogo();
     initFirebaseServices();
 
     // Sinkronkan hash routing
