@@ -129,36 +129,63 @@
     <!-- Sticky Navbar -->
     <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-emerald-100 shadow-sm">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="flex items-center justify-between h-20">
-          <!-- Logo & Brand -->
-          <a href="#beranda" class="flex items-center gap-3 group">
-            <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-emerald-800 to-emerald-950 border border-gold-400/60 flex items-center justify-center shadow-md group-hover:scale-105 transition">
-              <i data-lucide="book-open-check" class="w-6 h-6 text-gold-300"></i>
-            </div>
-            <div>
-              <div class="font-serif font-bold text-lg sm:text-xl text-emerald-950 leading-tight">Mathla'ul Huda</div>
-              <div class="text-[11px] uppercase tracking-widest text-gold-600 font-semibold">Pondok Pesantren Modern</div>
+        <div class="flex items-center justify-between h-20 sm:h-24 gap-3">
+          <!-- Logo & Brand Resmi Pondok Modern Mathlaul Huda -->
+          <a href="#beranda" class="flex items-center gap-3 group shrink-0 max-w-[78%] sm:max-w-none">
+            <!-- Gambar Logo Banner Kustom (muncul otomatis jika file logo-header.jpg ada di GitHub atau diunggah via Admin) -->
+            <img id="navbar-custom-logo"
+                 src="./logo-header.jpg"
+                 alt="Pondok Modern Mathlaul Huda"
+                 onload="onNavbarCustomLogoLoad()"
+                 onerror="onNavbarCustomLogoError()"
+                 class="hidden h-12 sm:h-16 w-auto object-contain rounded-lg" />
+
+            <!-- Logo Vektor Resmi Bawaan (Replika Presisi Logo Mathlaul Huda) -->
+            <div id="navbar-svg-logo" class="flex items-center gap-2.5 sm:gap-3.5">
+              <svg viewBox="0 0 120 120" class="w-12 h-12 sm:w-14 sm:h-14 shrink-0 drop-shadow-sm group-hover:scale-105 transition" aria-hidden="true">
+                <rect x="4" y="4" width="112" height="112" rx="30" fill="#064e3b" stroke="#b58d33" stroke-width="4" />
+                <!-- Puncak Merah Kiri -->
+                <polygon points="28,74 56,22 65,36 44,74" fill="#dc2626" stroke="#b58d33" stroke-width="1.5" stroke-linejoin="round" />
+                <!-- Trapesium Putih Kiri Bawah -->
+                <polygon points="18,86 25,74 44,74 37,86" fill="#ffffff" stroke="#b58d33" stroke-width="1.5" stroke-linejoin="round" />
+                <!-- Segitiga Hijau Kanan -->
+                <polygon points="41,86 70,32 100,86" fill="#16a34a" stroke="#b58d33" stroke-width="1.5" stroke-linejoin="round" />
+                <polygon points="56,77 70,50 84,77" fill="#064e3b" stroke="#b58d33" stroke-width="1.2" stroke-linejoin="round" />
+                <!-- Aksen Geometris Sisi Kanan -->
+                <polygon points="73,46 79,46 76,52" fill="#dc2626" />
+                <polygon points="77,54 83,54 80,60" fill="#ffffff" />
+                <!-- Garis Pembatas Emas -->
+                <rect x="18" y="89" width="84" height="3.5" rx="1.5" fill="#1c1917" stroke="#b58d33" stroke-width="1" />
+                <!-- Kaligrafi Arab Mathla'ul Huda -->
+                <text x="60" y="108" text-anchor="middle" fill="#c9a24b" font-family="Amiri, serif" font-weight="700" font-size="16">مطلع الهدى</text>
+              </svg>
+              <div class="leading-none">
+                <div class="text-[11px] sm:text-sm font-extrabold tracking-[0.22em] text-gold-600 uppercase">PONDOK MODERN</div>
+                <div class="font-serif font-extrabold text-xl sm:text-3xl text-emerald-950 tracking-tight leading-tight">Mathlaul Huda</div>
+                <div class="hidden sm:block text-[10px] text-emerald-900/80 font-medium tracking-tight mt-0.5">Jl. Cimuncang No.1, Manggahang, Kec. Baleendah, Kab. Bandung, Jawa Barat 40375</div>
+              </div>
             </div>
           </a>
 
           <!-- Desktop Menu -->
-          <nav class="hidden xl:flex items-center gap-1">
-            <a href="#beranda" class="px-3 py-2 rounded-xl text-sm font-medium text-slate-700 hover:text-emerald-800 hover:bg-emerald-50 transition">Beranda</a>
-            <a href="#sejarah" class="px-3 py-2 rounded-xl text-sm font-medium text-slate-700 hover:text-emerald-800 hover:bg-emerald-50 transition">Sejarah</a>
-            <a href="#visi-misi" class="px-3 py-2 rounded-xl text-sm font-medium text-slate-700 hover:text-emerald-800 hover:bg-emerald-50 transition">Visi &amp; Nilai</a>
-            <a href="#kurikulum" class="px-3 py-2 rounded-xl text-sm font-medium text-slate-700 hover:text-emerald-800 hover:bg-emerald-50 transition">Kurikulum</a>
-            <a href="#aktivitas" class="px-3 py-2 rounded-xl text-sm font-medium text-slate-700 hover:text-emerald-800 hover:bg-emerald-50 transition">Jadwal &amp; Aktivitas</a>
-            <a href="#fasilitas" class="px-3 py-2 rounded-xl text-sm font-medium text-slate-700 hover:text-emerald-800 hover:bg-emerald-50 transition">Sarana</a>
-            <a href="#ekskul" class="px-3 py-2 rounded-xl text-sm font-medium text-slate-700 hover:text-emerald-800 hover:bg-emerald-50 transition">Ekskul</a>
-            <a href="#alumni" class="px-3 py-2 rounded-xl text-sm font-medium text-slate-700 hover:text-emerald-800 hover:bg-emerald-50 transition">Alumni</a>
-            <a href="#ppdb" class="ml-2 px-5 py-2.5 rounded-xl bg-gradient-to-r from-emerald-800 to-emerald-700 hover:from-emerald-900 hover:to-emerald-800 text-white text-sm font-semibold shadow-md transition inline-flex items-center gap-2">
+          <nav class="hidden xl:flex items-center gap-0.5">
+            <a href="#beranda" class="px-2.5 py-2 rounded-xl text-sm font-medium text-slate-700 hover:text-emerald-800 hover:bg-emerald-50 transition">Beranda</a>
+            <a href="#sejarah" class="px-2.5 py-2 rounded-xl text-sm font-medium text-slate-700 hover:text-emerald-800 hover:bg-emerald-50 transition">Sejarah</a>
+            <a href="#visi-misi" class="px-2.5 py-2 rounded-xl text-sm font-medium text-slate-700 hover:text-emerald-800 hover:bg-emerald-50 transition">Visi &amp; Nilai</a>
+            <a href="#kurikulum" class="px-2.5 py-2 rounded-xl text-sm font-medium text-slate-700 hover:text-emerald-800 hover:bg-emerald-50 transition">Kurikulum</a>
+            <a href="#aktivitas" class="px-2.5 py-2 rounded-xl text-sm font-medium text-slate-700 hover:text-emerald-800 hover:bg-emerald-50 transition">Jadwal</a>
+            <a href="#fasilitas" class="px-2.5 py-2 rounded-xl text-sm font-medium text-slate-700 hover:text-emerald-800 hover:bg-emerald-50 transition">Sarana</a>
+            <a href="#ekskul" class="px-2.5 py-2 rounded-xl text-sm font-medium text-slate-700 hover:text-emerald-800 hover:bg-emerald-50 transition">Ekskul</a>
+            <a href="#alumni" class="px-2.5 py-2 rounded-xl text-sm font-medium text-slate-700 hover:text-emerald-800 hover:bg-emerald-50 transition">Alumni</a>
+            <a href="#berita" class="px-2.5 py-2 rounded-xl text-sm font-medium text-slate-700 hover:text-emerald-800 hover:bg-emerald-50 transition">Berita</a>
+            <a href="#ppdb" class="ml-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-emerald-800 to-emerald-700 hover:from-emerald-900 hover:to-emerald-800 text-white text-sm font-semibold shadow-md transition inline-flex items-center gap-2">
               <i data-lucide="user-plus" class="w-4 h-4 text-gold-300"></i>
-              <span>PPDB Online</span>
+              <span>PPDB</span>
             </a>
           </nav>
 
           <!-- Mobile Hamburger -->
-          <button type="button" onclick="toggleMobileNav()" aria-label="Buka Menu" class="xl:hidden p-2.5 rounded-xl border border-emerald-100 text-emerald-900 hover:bg-emerald-50 transition">
+          <button type="button" onclick="toggleMobileNav()" aria-label="Buka Menu" class="xl:hidden p-2.5 rounded-xl border border-emerald-100 text-emerald-900 hover:bg-emerald-50 transition shrink-0">
             <i id="mobile-nav-icon" data-lucide="menu" class="w-6 h-6"></i>
           </button>
         </div>
@@ -170,10 +197,11 @@
         <a href="#sejarah" onclick="toggleMobileNav(false)" class="block px-4 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-emerald-50 hover:text-emerald-900">Sejarah Pesantren</a>
         <a href="#visi-misi" onclick="toggleMobileNav(false)" class="block px-4 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-emerald-50 hover:text-emerald-900">Visi, Misi &amp; Nilai Dasar</a>
         <a href="#kurikulum" onclick="toggleMobileNav(false)" class="block px-4 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-emerald-50 hover:text-emerald-900">Kurikulum &amp; Program</a>
-        <a href="#aktivitas" onclick="toggleMobileNav(false)" class="block px-4 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-emerald-50 hover:text-emerald-900">Aktivitas, TengKo &amp; Jadwal</a>
+        <a href="#aktivitas" onclick="toggleMobileNav(false)" class="block px-4 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-emerald-50 hover:text-emerald-900">TengKo &amp; Jadwal Santri</a>
         <a href="#fasilitas" onclick="toggleMobileNav(false)" class="block px-4 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-emerald-50 hover:text-emerald-900">Sarana &amp; Prasarana</a>
         <a href="#ekskul" onclick="toggleMobileNav(false)" class="block px-4 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-emerald-50 hover:text-emerald-900">Ekstrakurikuler</a>
         <a href="#alumni" onclick="toggleMobileNav(false)" class="block px-4 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-emerald-50 hover:text-emerald-900">Direktori Alumni</a>
+        <a href="#berita" onclick="toggleMobileNav(false)" class="block px-4 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-emerald-50 hover:text-emerald-900">Berita &amp; Kegiatan Santri</a>
         <a href="#ppdb" onclick="toggleMobileNav(false)" class="block px-4 py-3 rounded-xl bg-emerald-800 text-white text-center text-sm font-bold shadow">Daftar Santri Baru (PPDB)</a>
       </div>
     </header>
@@ -559,20 +587,17 @@
         <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
           <div class="space-y-3 max-w-2xl">
             <span class="inline-block px-4 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold uppercase tracking-widest">Pembinaan Karakter &amp; Disiplin</span>
-            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-emerald-950">Aktivitas &amp; Jadwal Santri</h2>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-emerald-950">Jadwal Kegiatan Santri</h2>
             <p class="text-slate-600 text-sm sm:text-base">
-              Dokumentasi kegiatan santri serta sistem kedisiplinan terpadu 24 jam dari bangun tidur pukul 04.00 WIB hingga istirahat malam.
+              Sistem kedisiplinan terpadu 24 jam dari bangun tidur pukul 04.00 WIB hingga istirahat malam beserta agenda mingguan utama santri.
             </p>
           </div>
 
-          <div class="inline-flex p-1.5 rounded-2xl bg-slate-100 border border-emerald-200 shadow-sm self-start">
-            <button type="button" id="tab-btn-jadwal" onclick="switchAcademicTab('jadwal')" class="px-5 py-2.5 rounded-xl text-sm font-bold bg-emerald-800 text-white shadow transition">
-              Jadwal Harian &amp; Mingguan
-            </button>
-            <button type="button" id="tab-btn-kegiatan" onclick="switchAcademicTab('kegiatan')" class="px-5 py-2.5 rounded-xl text-sm font-semibold text-slate-600 hover:text-emerald-900 transition">
-              Berita &amp; Galeri
-            </button>
-          </div>
+          <a href="#berita" class="self-start inline-flex items-center gap-2 px-5 py-3 rounded-2xl bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 text-emerald-900 text-sm font-bold transition">
+            <i data-lucide="newspaper" class="w-4 h-4 text-emerald-700"></i>
+            <span>Lihat Berita &amp; Galeri Santri</span>
+            <i data-lucide="arrow-down" class="w-4 h-4"></i>
+          </a>
         </div>
 
         <!-- Banner Pembinaan Karakter TengKo & OSPM -->
@@ -654,9 +679,6 @@
             </div>
           </div>
         </div>
-
-        <!-- Panel Berita & Galeri Kegiatan -->
-        <div id="tab-panel-kegiatan" class="hidden grid sm:grid-cols-2 lg:grid-cols-3 gap-7 fade-in"></div>
       </div>
     </section>
 
@@ -908,7 +930,33 @@
       </div>
     </section>
 
-    <!-- 9. FOOTER & PETA LOKASI -->
+    <!-- 9. BERITA & GALERI KEGIATAN SANTRI -->
+    <section id="berita" class="py-20 sm:py-24 bg-slate-50 border-t border-emerald-100">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-10 space-y-3 max-w-2xl">
+          <span class="inline-block px-4 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold uppercase tracking-widest">Warta &amp; Dokumentasi</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-emerald-950">Berita &amp; Kegiatan Santri</h2>
+          <p class="text-slate-600 text-sm sm:text-base">
+            Ikuti kabar terbaru, dokumentasi kegiatan harian, prestasi, dan agenda besar Pondok Pesantren Modern Mathla'ul Huda.
+          </p>
+        </div>
+
+        <!-- Pencarian & Filter Kategori Berita -->
+        <div class="bg-white p-4 rounded-3xl border border-emerald-100 shadow-sm mb-8 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+          <div id="berita-filter-bar" class="flex flex-wrap gap-2"></div>
+          <div class="relative w-full lg:w-72 shrink-0">
+            <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+            <input id="berita-search-input" type="text" oninput="renderPublicActivities()" placeholder="Cari berita atau kegiatan..."
+                   class="w-full pl-10 pr-4 py-2.5 rounded-2xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600" />
+          </div>
+        </div>
+
+        <!-- Daftar Kartu Berita & Galeri -->
+        <div id="public-berita-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-7"></div>
+      </div>
+    </section>
+
+    <!-- 10. FOOTER & PETA LOKASI -->
     <footer class="bg-emerald-950 text-emerald-100 pt-16 pb-8 mt-auto border-t-4 border-gold-500">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="grid lg:grid-cols-12 gap-10 pb-12 border-b border-emerald-900">
@@ -945,6 +993,7 @@
               <li><a href="#aktivitas" class="hover:text-gold-300 transition">TengKo &amp; Jadwal Santri</a></li>
               <li><a href="#fasilitas" class="hover:text-gold-300 transition">Sarana &amp; Prasarana</a></li>
               <li><a href="#ekskul" class="hover:text-gold-300 transition">Ekstrakurikuler</a></li>
+              <li><a href="#berita" class="hover:text-gold-300 transition">Berita &amp; Kegiatan Santri</a></li>
               <li><a href="#ppdb" class="hover:text-gold-300 transition font-semibold text-gold-300">Pendaftaran PPDB Online</a></li>
             </ul>
           </div>
@@ -1127,10 +1176,40 @@
               <h1 class="font-serif text-2xl sm:text-3xl font-bold text-emerald-950">Dashboard Administrator</h1>
               <p class="text-sm text-slate-500">Pantau pendaftaran PPDB dan kelola konten profil Pondok Pesantren Modern Mathla'ul Huda.</p>
             </div>
-            <button type="button" onclick="seedInitialFirestoreData(true)" class="self-start inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-emerald-300 bg-emerald-50 hover:bg-emerald-100 text-emerald-900 text-xs font-bold transition shadow-sm">
-              <i data-lucide="refresh-cw" class="w-3.5 h-3.5 text-emerald-700"></i>
-              <span>Sinkronkan Data Profil Resmi ke Database</span>
-            </button>
+            <div class="flex flex-wrap gap-2">
+              <button type="button" onclick="openActivityFormModal()" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-800 hover:bg-emerald-900 text-white text-xs font-bold transition shadow-sm">
+                <i data-lucide="upload-cloud" class="w-3.5 h-3.5 text-gold-300"></i>
+                <span>Upload Berita / Kegiatan</span>
+              </button>
+              <button type="button" onclick="seedInitialFirestoreData(true)" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-emerald-300 bg-emerald-50 hover:bg-emerald-100 text-emerald-900 text-xs font-bold transition shadow-sm">
+                <i data-lucide="refresh-cw" class="w-3.5 h-3.5 text-emerald-700"></i>
+                <span>Sinkronkan Data Profil Resmi</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Pengaturan Logo Header Resmi -->
+          <div class="bg-white rounded-2xl border border-emerald-200 shadow-sm p-5 flex flex-col md:flex-row md:items-center justify-between gap-4">
+            <div class="flex items-start gap-3.5">
+              <div class="w-11 h-11 rounded-xl bg-emerald-50 text-emerald-800 flex items-center justify-center shrink-0">
+                <i data-lucide="image" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h2 class="font-bold text-emerald-950 text-sm">Logo Banner Header Atas (Navbar)</h2>
+                <p class="text-xs text-slate-500 mt-0.5">Unggah gambar banner logo resmi Pondok Modern Mathlaul Huda agar langsung tampil di bagian atas website pada semua perangkat.</p>
+                <div id="admin-logo-status" class="text-[11px] font-semibold text-emerald-700 mt-1">Menggunakan Logo Vektor Resmi Bawaan</div>
+              </div>
+            </div>
+            <div class="flex flex-wrap items-center gap-2 shrink-0">
+              <label class="cursor-pointer inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-800 hover:bg-emerald-900 text-white text-xs font-bold transition">
+                <i data-lucide="upload" class="w-3.5 h-3.5 text-gold-300"></i>
+                <span>Upload Gambar Logo</span>
+                <input type="file" accept="image/*" onchange="handleBrandLogoUpload(this)" class="hidden" />
+              </label>
+              <button type="button" onclick="resetBrandLogo()" class="px-3.5 py-2.5 rounded-xl border border-slate-200 hover:bg-slate-50 text-slate-600 text-xs font-semibold transition">
+                Reset Bawaan
+              </button>
+            </div>
           </div>
 
           <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
@@ -1892,10 +1971,12 @@
     // State Memori Aplikasi
     let appData = structuredClone(DEFAULT_DATA);
     let currentEkskulCategory = 'Semua';
+    let currentBeritaCategory = 'Semua';
     let currentTestimonialIdx = 0;
     let pendingPPDBFiles = { foto: '', kk: '', akta: '' };
     let tempActivityPhotos = [];
     let confirmCallback = null;
+    let brandingLogoUrl = '';
 
     // =========================================================================
     // 3. HELPER FUNCTIONS (SANITASI, FORMAT, MODAL, TOAST, KOMPRESI GAMBAR)
@@ -2054,6 +2135,17 @@
         }
       };
 
+      // Listener Logo Header Resmi (Branding)
+      onSnapshot(
+        getPublicDocRef('meta', 'branding'),
+        (snap) => {
+          const data = snap.exists() ? snap.data() : {};
+          brandingLogoUrl = data.logoUrl || '';
+          applyBrandingLogo(brandingLogoUrl);
+        },
+        (error) => handleListenerError('branding', error)
+      );
+
       // Pasang semua real-time listener terlebih dahulu & selalu sinkronkan walau kosong
       onSnapshot(
         getPublicCollectionRef('kegiatan'),
@@ -2209,78 +2301,90 @@
     }
 
     // =========================================================================
-    // 5. ROUTING & AUTHENTICATION
+    // 5. NAVIGASI VIEW & AUTENTIKASI ADMIN (FIREBASE AUTH)
     // =========================================================================
-    function navigateTo(route) {
+    function requireAdminAuth(actionLabel = 'mengelola konten') {
+      if (!currentAdminUser) {
+        showToast(`Akses ditolak. Hanya Admin yang dapat ${actionLabel}.`, 'error');
+        navigateTo('admin-login');
+        return false;
+      }
+      return true;
+    }
+
+    function navigateTo(view) {
       const publicView = document.getElementById('public-view');
       const loginView = document.getElementById('admin-login-view');
       const dashView = document.getElementById('admin-dashboard-view');
 
-      publicView.classList.add('hidden');
-      loginView.classList.add('hidden');
-      dashView.classList.add('hidden');
+      if (view === 'admin-dashboard' && !currentAdminUser) {
+        view = 'admin-login';
+      }
 
-      if (route === 'admin-login') {
-        if (currentAdminUser) {
-          navigateTo('admin-dashboard');
-          return;
-        }
-        loginView.classList.remove('hidden');
-        window.location.hash = '#/admin/login';
-      } else if (route === 'admin-dashboard') {
-        if (!currentAdminUser) {
-          navigateTo('admin-login');
-          return;
-        }
-        dashView.classList.remove('hidden');
-        window.location.hash = '#/admin/dashboard';
+      publicView.classList.toggle('hidden', view !== 'public');
+      loginView.classList.toggle('hidden', view !== 'admin-login');
+      dashView.classList.toggle('hidden', view !== 'admin-dashboard');
+
+      if (view === 'admin-login') {
+        if (window.location.hash !== '#/admin/login') window.location.hash = '#/admin/login';
+      } else if (view === 'admin-dashboard') {
+        if (window.location.hash !== '#/admin/dashboard') window.location.hash = '#/admin/dashboard';
         renderAllAdminSections();
       } else {
-        publicView.classList.remove('hidden');
         if (window.location.hash.startsWith('#/admin')) {
-          window.location.hash = '';
+          history.replaceState(null, '', window.location.pathname + window.location.search);
         }
         renderAllPublicSections();
       }
+
       window.scrollTo({ top: 0, behavior: 'smooth' });
       lucide.createIcons();
     }
 
     function toggleMobileNav(forceState) {
       const menu = document.getElementById('mobile-nav-menu');
-      const shouldShow = typeof forceState === 'boolean' ? forceState : menu.classList.contains('hidden');
-      menu.classList.toggle('hidden', !shouldShow);
+      const icon = document.getElementById('mobile-nav-icon');
+      if (!menu) return;
+      const shouldOpen = typeof forceState === 'boolean' ? forceState : menu.classList.contains('hidden');
+      menu.classList.toggle('hidden', !shouldOpen);
+      if (icon) {
+        icon.setAttribute('data-lucide', shouldOpen ? 'x' : 'menu');
+        lucide.createIcons();
+      }
     }
 
     async function handleAdminLogin(e) {
       e.preventDefault();
       const email = document.getElementById('login-email').value.trim();
-      const pass = document.getElementById('login-password').value;
+      const password = document.getElementById('login-password').value;
       const remember = document.getElementById('login-remember').checked;
-      const errBox = document.getElementById('login-error-box');
-      const errText = document.getElementById('login-error-text');
+      const errorBox = document.getElementById('login-error-box');
+      const errorText = document.getElementById('login-error-text');
+
+      errorBox.classList.add('hidden');
 
       if (!auth) {
-        errBox.classList.remove('hidden');
-        errText.textContent = 'Layanan Firebase Authentication belum siap. Muat ulang halaman.';
+        errorText.textContent = 'Layanan Firebase Authentication belum siap.';
+        errorBox.classList.remove('hidden');
         return;
       }
 
       try {
-        errBox.classList.add('hidden');
         await setPersistence(auth, remember ? browserLocalPersistence : browserSessionPersistence);
-        await signInWithEmailAndPassword(auth, email, pass);
-        showToast('Login berhasil! Selamat datang di Dashboard CMS.', 'success');
+        const cred = await signInWithEmailAndPassword(auth, email, password);
+        currentAdminUser = cred.user;
+        showToast('Berhasil masuk sebagai Administrator.', 'success');
         navigateTo('admin-dashboard');
-      } catch (error) {
-        errBox.classList.remove('hidden');
-        if (error.code === 'auth/invalid-credential' || error.code === 'auth/user-not-found' || error.code === 'auth/wrong-password') {
-          errText.textContent = 'Email atau password tidak sesuai dengan akun Admin di Firebase Authentication.';
-        } else if (error.code === 'auth/too-many-requests') {
-          errText.textContent = 'Terlalu banyak percobaan login gagal. Silakan tunggu beberapa saat.';
-        } else {
-          errText.textContent = 'Gagal masuk: ' + error.message;
+      } catch (err) {
+        console.error('Admin login error:', err);
+        let msg = 'Email atau password salah. Pastikan akun sudah terdaftar di Firebase Authentication.';
+        if (err.code === 'auth/too-many-requests') {
+          msg = 'Terlalu banyak percobaan login gagal. Silakan tunggu beberapa saat lalu coba lagi.';
+        } else if (err.code === 'auth/network-request-failed') {
+          msg = 'Koneksi internet bermasalah. Periksa jaringan Anda lalu coba lagi.';
         }
+        errorText.textContent = msg;
+        errorBox.classList.remove('hidden');
       }
     }
 
@@ -2288,20 +2392,114 @@
       try {
         if (auth) await signOut(auth);
         currentAdminUser = null;
-        if (unsubscribePpdb) {
-          unsubscribePpdb();
-          unsubscribePpdb = null;
-        }
-        showToast('Anda telah keluar dari sesi Admin.', 'info');
+        showToast('Anda telah keluar dari Dashboard Admin.', 'info');
         navigateTo('public');
       } catch (err) {
-        showToast('Gagal keluar dari sesi: ' + err.message, 'error');
+        showToast('Gagal keluar: ' + err.message, 'error');
       }
     }
 
     // =========================================================================
-    // 6. RENDER HALAMAN PUBLIK
+    // 6. RENDER HALAMAN PUBLIK & PENGATURAN LOGO HEADER
     // =========================================================================
+    function onNavbarCustomLogoLoad() {
+      const img = document.getElementById('navbar-custom-logo');
+      const svg = document.getElementById('navbar-svg-logo');
+      if (img && svg) {
+        img.classList.remove('hidden');
+        svg.classList.add('hidden');
+      }
+    }
+
+    function onNavbarCustomLogoError() {
+      const img = document.getElementById('navbar-custom-logo');
+      const svg = document.getElementById('navbar-svg-logo');
+      if (img && svg) {
+        img.classList.add('hidden');
+        svg.classList.remove('hidden');
+      }
+    }
+
+    function applyBrandingLogo(url) {
+      const img = document.getElementById('navbar-custom-logo');
+      const svg = document.getElementById('navbar-svg-logo');
+      const statusEl = document.getElementById('admin-logo-status');
+      if (url && img && svg) {
+        img.src = url;
+        img.classList.remove('hidden');
+        svg.classList.add('hidden');
+        if (statusEl) statusEl.textContent = 'Logo Gambar Kustom Aktif (Tersinkronisasi di Semua Perangkat)';
+      } else {
+        if (img && svg) {
+          img.classList.add('hidden');
+          svg.classList.remove('hidden');
+        }
+        if (statusEl) statusEl.textContent = 'Menggunakan Logo Vektor Resmi Bawaan';
+      }
+    }
+
+    function handleBrandLogoUpload(input) {
+      if (!requireAdminAuth('mengubah logo header')) {
+        input.value = '';
+        return;
+      }
+      const file = input.files && input.files[0];
+      if (!file || !file.type.startsWith('image/')) return;
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        const imageObj = new Image();
+        imageObj.onload = async () => {
+          const maxWidth = 1200;
+          let { width, height } = imageObj;
+          if (width > maxWidth) {
+            height = Math.round((height * maxWidth) / width);
+            width = maxWidth;
+          }
+          const canvas = document.createElement('canvas');
+          canvas.width = width;
+          canvas.height = height;
+          const ctx = canvas.getContext('2d');
+          ctx.fillStyle = '#ffffff';
+          ctx.fillRect(0, 0, width, height);
+          ctx.drawImage(imageObj, 0, 0, width, height);
+          const dataUrl = canvas.toDataURL('image/jpeg', 0.9);
+          try {
+            if (db) {
+              await setDoc(getPublicDocRef('meta', 'branding'), {
+                logoUrl: dataUrl,
+                updatedAt: new Date().toISOString()
+              });
+            }
+            brandingLogoUrl = dataUrl;
+            applyBrandingLogo(dataUrl);
+            showToast('Logo banner header berhasil diperbarui!', 'success');
+          } catch (err) {
+            showToast('Gagal menyimpan logo: ' + err.message, 'error');
+          }
+        };
+        imageObj.src = ev.target.result;
+      };
+      reader.readAsDataURL(file);
+      input.value = '';
+    }
+
+    async function resetBrandLogo() {
+      if (!requireAdminAuth('mereset logo header')) return;
+      try {
+        if (db) {
+          await setDoc(getPublicDocRef('meta', 'branding'), {
+            logoUrl: '',
+            updatedAt: new Date().toISOString()
+          });
+        }
+        brandingLogoUrl = '';
+        applyBrandingLogo('');
+        showToast('Logo header dikembalikan ke logo vektor resmi bawaan.', 'info');
+      } catch (err) {
+        showToast('Gagal mereset logo: ' + err.message, 'error');
+      }
+    }
+
     function renderAllPublicSections() {
       renderPublicActivities();
       renderPublicSchedules();
@@ -2313,33 +2511,41 @@
       lucide.createIcons();
     }
 
-    function switchAcademicTab(tab) {
-      const btnKeg = document.getElementById('tab-btn-kegiatan');
-      const btnJad = document.getElementById('tab-btn-jadwal');
-      const panKeg = document.getElementById('tab-panel-kegiatan');
-      const panJad = document.getElementById('tab-panel-jadwal');
-
-      if (tab === 'kegiatan') {
-        btnKeg.className = 'px-5 py-2.5 rounded-xl text-sm font-bold bg-emerald-800 text-white shadow transition';
-        btnJad.className = 'px-5 py-2.5 rounded-xl text-sm font-semibold text-slate-600 hover:text-emerald-900 transition';
-        panJad.classList.add('hidden');
-        panKeg.classList.remove('hidden');
-      } else {
-        btnJad.className = 'px-5 py-2.5 rounded-xl text-sm font-bold bg-emerald-800 text-white shadow transition';
-        btnKeg.className = 'px-5 py-2.5 rounded-xl text-sm font-semibold text-slate-600 hover:text-emerald-900 transition';
-        panKeg.classList.add('hidden');
-        panJad.classList.remove('hidden');
-      }
+    function filterBerita(cat) {
+      currentBeritaCategory = cat;
+      renderPublicActivities();
     }
 
     function renderPublicActivities() {
-      const grid = document.getElementById('tab-panel-kegiatan');
+      const filterBar = document.getElementById('berita-filter-bar');
+      const grid = document.getElementById('public-berita-grid');
       if (!grid) return;
-      if (!appData.activities.length) {
-        grid.innerHTML = `<div class="col-span-full text-center py-12 text-slate-500">Belum ada data kegiatan.</div>`;
+
+      const categories = ['Semua', ...new Set(appData.activities.map(a => a.category).filter(Boolean))];
+      if (!categories.includes(currentBeritaCategory)) currentBeritaCategory = 'Semua';
+
+      if (filterBar) {
+        filterBar.innerHTML = categories.map(cat => `
+          <button type="button" onclick="filterBerita('${escapeHtml(cat)}')"
+                  class="px-3.5 py-2 rounded-xl text-xs font-bold transition ${currentBeritaCategory === cat ? 'bg-emerald-800 text-white shadow-sm' : 'bg-emerald-50 text-emerald-900 hover:bg-emerald-100'}">
+            ${escapeHtml(cat)}
+          </button>
+        `).join('');
+      }
+
+      const q = (document.getElementById('berita-search-input')?.value || '').toLowerCase().trim();
+      const filtered = appData.activities.filter(act => {
+        const matchCat = currentBeritaCategory === 'Semua' || act.category === currentBeritaCategory;
+        const matchQ = !q || `${act.title} ${act.description} ${act.category}`.toLowerCase().includes(q);
+        return matchCat && matchQ;
+      });
+
+      if (!filtered.length) {
+        grid.innerHTML = `<div class="col-span-full bg-white rounded-3xl border border-emerald-100 py-12 text-center text-slate-500 text-sm">Belum ada berita atau kegiatan santri yang cocok.</div>`;
         return;
       }
-      grid.innerHTML = appData.activities.map(act => {
+
+      grid.innerHTML = filtered.map(act => {
         const cover = (act.photos && act.photos[0]) || 'https://placehold.co/800x500/064e3b/ffffff?text=Kegiatan+Santri';
         const photoCount = (act.photos && act.photos.length) || 1;
         return `
@@ -2363,6 +2569,7 @@
           </article>
         `;
       }).join('');
+      lucide.createIcons();
     }
 
     function openActivityModal(id) {
@@ -2958,6 +3165,7 @@
     }
 
     function openActivityFormModal(id = '') {
+      if (!requireAdminAuth('mengunggah atau mengedit berita & kegiatan')) return;
       const act = id ? appData.activities.find(a => a.id === id) : null;
       document.getElementById('act-modal-heading').textContent = act ? 'Edit Kegiatan' : 'Tambah Kegiatan Baru';
       document.getElementById('act-form-id').value = act ? act.id : '';
@@ -3012,6 +3220,7 @@
 
     async function saveActivityForm(e) {
       e.preventDefault();
+      if (!requireAdminAuth('menyimpan berita & kegiatan santri')) return;
       const id = document.getElementById('act-form-id').value || `act-${Date.now()}`;
       const payload = {
         id,
@@ -3031,6 +3240,7 @@
     }
 
     function deleteActivity(id) {
+      if (!requireAdminAuth('menghapus berita & kegiatan santri')) return;
       openConfirmModal('Hapus Kegiatan', 'Artikel dan galeri kegiatan ini akan dihapus dari halaman publik. Lanjutkan?', async () => {
         try {
           if (db) await deleteDoc(getPublicDocRef('kegiatan', id));
@@ -3385,7 +3595,11 @@
     Object.assign(window, {
       navigateTo,
       toggleMobileNav,
-      switchAcademicTab,
+      onNavbarCustomLogoLoad,
+      onNavbarCustomLogoError,
+      handleBrandLogoUpload,
+      resetBrandLogo,
+      filterBerita,
       openActivityModal,
       setActiveActivityModalPhoto,
       closeActivityModal,
