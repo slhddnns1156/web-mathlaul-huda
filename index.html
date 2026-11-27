@@ -70,6 +70,15 @@
       }
     }
 
+    /* Menyembunyikan scrollbar bawaan pada slider horizontal agar tampilan lebih bersih */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
     @media print {
       body * {
         visibility: hidden;
@@ -245,7 +254,8 @@
 
           <div class="lg:col-span-5 hidden sm:block">
             <div class="relative rounded-3xl overflow-hidden border-2 border-gold-400/40 shadow-2xl bg-emerald-900/50 backdrop-blur-md p-3">
-              <img src="https://images.unsplash.com/photo-1609599006353-e629aaabfeae?auto=format&fit=crop&w=900&q=80"
+              <img id="hero-card-image"
+                   src="https://images.unsplash.com/photo-1609599006353-e629aaabfeae?auto=format&fit=crop&w=900&q=80"
                    alt="Suasana Belajar Santri Mathla'ul Huda"
                    onerror="this.src='https://placehold.co/800x600/065f46/ffffff?text=Pondok+Modern+Mathla%27ul+Huda'"
                    class="w-full h-72 object-cover rounded-2xl" />
@@ -933,26 +943,36 @@
     <!-- 9. BERITA & GALERI KEGIATAN SANTRI -->
     <section id="berita" class="py-20 sm:py-24 bg-slate-50 border-t border-emerald-100">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="mb-10 space-y-3 max-w-2xl">
-          <span class="inline-block px-4 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold uppercase tracking-widest">Warta &amp; Dokumentasi</span>
-          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-emerald-950">Berita &amp; Kegiatan Santri</h2>
-          <p class="text-slate-600 text-sm sm:text-base">
-            Ikuti kabar terbaru, dokumentasi kegiatan harian, prestasi, dan agenda besar Pondok Pesantren Modern Mathla'ul Huda.
-          </p>
-        </div>
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-5 mb-10">
+          <div class="space-y-3 max-w-2xl">
+            <span class="inline-block px-4 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold uppercase tracking-widest">Warta &amp; Dokumentasi</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-emerald-950">Berita &amp; Kegiatan Santri</h2>
+            <p class="text-slate-600 text-sm sm:text-base">
+              Ikuti kabar terbaru, dokumentasi kegiatan harian, prestasi, dan agenda besar Pondok Pesantren Modern Mathla'ul Huda.
+            </p>
+          </div>
 
-        <!-- Pencarian & Filter Kategori Berita -->
-        <div class="bg-white p-4 rounded-3xl border border-emerald-100 shadow-sm mb-8 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
-          <div id="berita-filter-bar" class="flex flex-wrap gap-2"></div>
-          <div class="relative w-full lg:w-72 shrink-0">
-            <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
-            <input id="berita-search-input" type="text" oninput="renderPublicActivities()" placeholder="Cari berita atau kegiatan..."
-                   class="w-full pl-10 pr-4 py-2.5 rounded-2xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600" />
+          <!-- Tombol Navigasi Geser Kiri / Kanan -->
+          <div class="flex items-center gap-2.5 self-start sm:self-end shrink-0">
+            <button type="button" onclick="scrollBeritaSlider(-1)" aria-label="Geser Berita ke Kiri"
+                    class="w-11 h-11 rounded-full bg-white border border-emerald-200 hover:bg-emerald-800 hover:text-white text-emerald-900 flex items-center justify-center shadow-sm transition">
+              <i data-lucide="chevron-left" class="w-5 h-5"></i>
+            </button>
+            <button type="button" onclick="scrollBeritaSlider(1)" aria-label="Geser Berita ke Kanan"
+                    class="w-11 h-11 rounded-full bg-white border border-emerald-200 hover:bg-emerald-800 hover:text-white text-emerald-900 flex items-center justify-center shadow-sm transition">
+              <i data-lucide="chevron-right" class="w-5 h-5"></i>
+            </button>
           </div>
         </div>
 
-        <!-- Daftar Kartu Berita & Galeri -->
-        <div id="public-berita-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-7"></div>
+        <!-- Daftar Kartu Berita & Galeri (Horizontal Scroll / Swipeable) -->
+        <div id="public-berita-grid" class="flex gap-5 sm:gap-6 overflow-x-auto snap-x snap-mandatory scroll-smooth pb-4 -mx-4 px-4 sm:mx-0 sm:px-0 no-scrollbar"></div>
+
+        <!-- Petunjuk Geser untuk Pengguna Mobile -->
+        <div class="mt-3 flex items-center justify-center gap-1.5 text-xs text-slate-400 font-medium sm:hidden">
+          <i data-lucide="move-horizontal" class="w-4 h-4 text-emerald-700"></i>
+          <span>Geser ke samping untuk melihat berita lainnya</span>
+        </div>
       </div>
     </section>
 
@@ -1207,6 +1227,31 @@
                 <input type="file" accept="image/*" onchange="handleBrandLogoUpload(this)" class="hidden" />
               </label>
               <button type="button" onclick="resetBrandLogo()" class="px-3.5 py-2.5 rounded-xl border border-slate-200 hover:bg-slate-50 text-slate-600 text-xs font-semibold transition">
+                Reset Bawaan
+              </button>
+            </div>
+          </div>
+
+          <!-- Pengaturan Foto Utama Beranda (Pengganti Gambar Al-Qur'an) -->
+          <div class="bg-white rounded-2xl border border-emerald-200 shadow-sm p-5 flex flex-col md:flex-row md:items-center justify-between gap-4">
+            <div class="flex items-start gap-3.5">
+              <img id="admin-hero-card-preview"
+                   src="https://images.unsplash.com/photo-1609599006353-e629aaabfeae?auto=format&fit=crop&w=900&q=80"
+                   alt="Preview Foto Utama Beranda"
+                   class="w-16 h-12 rounded-xl object-cover border border-emerald-100 shrink-0 bg-slate-100" />
+              <div>
+                <h2 class="font-bold text-emerald-950 text-sm">Foto Utama Beranda (Kotak Banner Kanan)</h2>
+                <p class="text-xs text-slate-500 mt-0.5">Ganti gambar Al-Qur'an di halaman depan (Beranda) dengan foto pesantren, logo, atau kegiatan santri pilihan Anda.</p>
+                <div id="admin-hero-card-status" class="text-[11px] font-semibold text-emerald-700 mt-1">Menggunakan Foto Al-Qur'an Bawaan</div>
+              </div>
+            </div>
+            <div class="flex flex-wrap items-center gap-2 shrink-0">
+              <label class="cursor-pointer inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-800 hover:bg-emerald-900 text-white text-xs font-bold transition">
+                <i data-lucide="upload" class="w-3.5 h-3.5 text-gold-300"></i>
+                <span>Upload Foto Beranda</span>
+                <input type="file" accept="image/*" onchange="handleHeroCardImageUpload(this)" class="hidden" />
+              </label>
+              <button type="button" onclick="resetHeroCardImage()" class="px-3.5 py-2.5 rounded-xl border border-slate-200 hover:bg-slate-50 text-slate-600 text-xs font-semibold transition">
                 Reset Bawaan
               </button>
             </div>
@@ -1971,12 +2016,13 @@
     // State Memori Aplikasi
     let appData = structuredClone(DEFAULT_DATA);
     let currentEkskulCategory = 'Semua';
-    let currentBeritaCategory = 'Semua';
     let currentTestimonialIdx = 0;
     let pendingPPDBFiles = { foto: '', kk: '', akta: '' };
     let tempActivityPhotos = [];
     let confirmCallback = null;
     let brandingLogoUrl = '';
+    const DEFAULT_HERO_CARD_IMAGE = 'https://images.unsplash.com/photo-1609599006353-e629aaabfeae?auto=format&fit=crop&w=900&q=80';
+    let heroCardImageUrl = '';
 
     // =========================================================================
     // 3. HELPER FUNCTIONS (SANITASI, FORMAT, MODAL, TOAST, KOMPRESI GAMBAR)
@@ -2144,6 +2190,17 @@
           applyBrandingLogo(brandingLogoUrl);
         },
         (error) => handleListenerError('branding', error)
+      );
+
+      // Listener Foto Utama Beranda (Pengganti Gambar Al-Qur'an)
+      onSnapshot(
+        getPublicDocRef('meta', 'heroMedia'),
+        (snap) => {
+          const data = snap.exists() ? snap.data() : {};
+          heroCardImageUrl = data.heroCardImageUrl || '';
+          applyHeroCardImage(heroCardImageUrl);
+        },
+        (error) => handleListenerError('heroMedia', error)
       );
 
       // Pasang semua real-time listener terlebih dahulu & selalu sinkronkan walau kosong
@@ -2500,6 +2557,62 @@
       }
     }
 
+    function applyHeroCardImage(url) {
+      const targetUrl = url || DEFAULT_HERO_CARD_IMAGE;
+      const heroImg = document.getElementById('hero-card-image');
+      const previewImg = document.getElementById('admin-hero-card-preview');
+      const statusEl = document.getElementById('admin-hero-card-status');
+      if (heroImg) heroImg.src = targetUrl;
+      if (previewImg) previewImg.src = targetUrl;
+      if (statusEl) {
+        statusEl.textContent = url
+          ? 'Foto Beranda Kustom Aktif (Tersinkronisasi di Semua Perangkat)'
+          : 'Menggunakan Foto Al-Qur\'an Bawaan';
+      }
+    }
+
+    function handleHeroCardImageUpload(input) {
+      if (!requireAdminAuth('mengubah foto utama beranda')) {
+        input.value = '';
+        return;
+      }
+      const file = input.files && input.files[0];
+      if (!file || !file.type.startsWith('image/')) return;
+      compressImageToDataUrl(file, 960, 0.82, async (dataUrl) => {
+        try {
+          if (db) {
+            await setDoc(getPublicDocRef('meta', 'heroMedia'), {
+              heroCardImageUrl: dataUrl,
+              updatedAt: new Date().toISOString()
+            });
+          }
+          heroCardImageUrl = dataUrl;
+          applyHeroCardImage(dataUrl);
+          showToast('Foto utama beranda berhasil diperbarui!', 'success');
+        } catch (err) {
+          showToast('Gagal menyimpan foto beranda: ' + err.message, 'error');
+        }
+      });
+      input.value = '';
+    }
+
+    async function resetHeroCardImage() {
+      if (!requireAdminAuth('mereset foto utama beranda')) return;
+      try {
+        if (db) {
+          await setDoc(getPublicDocRef('meta', 'heroMedia'), {
+            heroCardImageUrl: '',
+            updatedAt: new Date().toISOString()
+          });
+        }
+        heroCardImageUrl = '';
+        applyHeroCardImage('');
+        showToast('Foto utama beranda dikembalikan ke gambar bawaan.', 'info');
+      } catch (err) {
+        showToast('Gagal mereset foto beranda: ' + err.message, 'error');
+      }
+    }
+
     function renderAllPublicSections() {
       renderPublicActivities();
       renderPublicSchedules();
@@ -2511,45 +2624,30 @@
       lucide.createIcons();
     }
 
-    function filterBerita(cat) {
-      currentBeritaCategory = cat;
-      renderPublicActivities();
+    function scrollBeritaSlider(direction) {
+      const container = document.getElementById('public-berita-grid');
+      if (!container) return;
+      const firstCard = container.querySelector('article');
+      const step = firstCard ? firstCard.offsetWidth + 24 : 340;
+      container.scrollBy({ left: direction * step, behavior: 'smooth' });
     }
 
     function renderPublicActivities() {
-      const filterBar = document.getElementById('berita-filter-bar');
       const grid = document.getElementById('public-berita-grid');
       if (!grid) return;
 
-      const categories = ['Semua', ...new Set(appData.activities.map(a => a.category).filter(Boolean))];
-      if (!categories.includes(currentBeritaCategory)) currentBeritaCategory = 'Semua';
+      const list = appData.activities || [];
 
-      if (filterBar) {
-        filterBar.innerHTML = categories.map(cat => `
-          <button type="button" onclick="filterBerita('${escapeHtml(cat)}')"
-                  class="px-3.5 py-2 rounded-xl text-xs font-bold transition ${currentBeritaCategory === cat ? 'bg-emerald-800 text-white shadow-sm' : 'bg-emerald-50 text-emerald-900 hover:bg-emerald-100'}">
-            ${escapeHtml(cat)}
-          </button>
-        `).join('');
-      }
-
-      const q = (document.getElementById('berita-search-input')?.value || '').toLowerCase().trim();
-      const filtered = appData.activities.filter(act => {
-        const matchCat = currentBeritaCategory === 'Semua' || act.category === currentBeritaCategory;
-        const matchQ = !q || `${act.title} ${act.description} ${act.category}`.toLowerCase().includes(q);
-        return matchCat && matchQ;
-      });
-
-      if (!filtered.length) {
-        grid.innerHTML = `<div class="col-span-full bg-white rounded-3xl border border-emerald-100 py-12 text-center text-slate-500 text-sm">Belum ada berita atau kegiatan santri yang cocok.</div>`;
+      if (!list.length) {
+        grid.innerHTML = `<div class="w-full bg-white rounded-3xl border border-emerald-100 py-12 text-center text-slate-500 text-sm">Belum ada berita atau kegiatan santri yang diunggah.</div>`;
         return;
       }
 
-      grid.innerHTML = filtered.map(act => {
+      grid.innerHTML = list.map(act => {
         const cover = (act.photos && act.photos[0]) || 'https://placehold.co/800x500/064e3b/ffffff?text=Kegiatan+Santri';
         const photoCount = (act.photos && act.photos.length) || 1;
         return `
-          <article onclick="openActivityModal('${escapeHtml(act.id)}')" class="cursor-pointer group bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-xl border border-emerald-100 transition flex flex-col">
+          <article onclick="openActivityModal('${escapeHtml(act.id)}')" class="w-[84%] sm:w-[340px] lg:w-[365px] shrink-0 snap-start cursor-pointer group bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-xl border border-emerald-100 transition flex flex-col">
             <div class="relative h-52 overflow-hidden bg-emerald-950">
               <img src="${escapeHtml(cover)}" alt="${escapeHtml(act.title)}"
                    onerror="this.src='https://placehold.co/800x500/064e3b/ffffff?text=Kegiatan'"
@@ -3599,7 +3697,9 @@
       onNavbarCustomLogoError,
       handleBrandLogoUpload,
       resetBrandLogo,
-      filterBerita,
+      handleHeroCardImageUpload,
+      resetHeroCardImage,
+      scrollBeritaSlider,
       openActivityModal,
       setActiveActivityModalPhoto,
       closeActivityModal,
